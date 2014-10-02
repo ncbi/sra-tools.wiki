@@ -9,12 +9,8 @@ OS | are available here
 **CentOS** | [sratoolkit.current-centos_linux64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz)
 **Mac OS X** | [sratoolkit.current-mac64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz)
 
-#### The installation process for Mac OS X and the two Linux distributions is roughly identical.
+#### The installation processes for Mac OS X and the two Linux distributions are roughly identical.
 ##### 1. Fetch the tar file from the canonical location at NCBI:
-* For Mac OS X, (or use `wget` if you have it installed, see the Linux examples)
-```sh
-curl --output sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz
-```
 * For Ubuntu,
 ```sh
 wget --output-document sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz
@@ -22,6 +18,10 @@ wget --output-document sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/s
 * For CentOS,
 ```sh
 wget --output-document sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz
+```
+* For Mac OS X, (or use `wget` if you prefer)
+```sh
+curl --output sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz
 ```
 
 ##### 2. Extract the contents of the tar file:
