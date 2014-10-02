@@ -9,6 +9,30 @@ OS | are available here
 **CentOS** | [sratoolkit.current-centos_linux64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz)
 **Mac OS X** | [sratoolkit.current-mac64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz)
 
+#### For installing on Windows:
+1. Download the above link zip file
+2. Extract it to your desktop, for example
+3. Open a command shell, for example Start/Run `cmd.exe`
+4. `cd` to the directory you extracted the zip file to, for example `Desktop`
+5. `cd bin`
+6. Test that the toolkit is functional:
+```sh
+fastq-dump --stdout -X 2 SRR390728
+```
+Within a few seconds, the command should produce this exact output (and nothing else):
+```
+Read 2 spots for SRR390728
+Written 2 spots for SRR390728
+@SRR390728.1 1 length=72
+CATTCTTCACGTAGTTCTCGAGCCTTGGTTTTCAGCGATGGAGAATGACTTTGACAAGCTGAGAGAAGNTNC
++SRR390728.1 1 length=72
+;;;;;;;;;;;;;;;;;;;;;;;;;;;9;;665142;;;;;;;;;;;;;;;;;;;;;;;;;;;;;96&&&&(
+@SRR390728.2 2 length=72
+AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
++SRR390728.2 2 length=72
+;;;;;;;;;;;;;;;;;4;;;;3;393.1+4&&5&&;;;;;;;;;;;;;;;;;;;;;<9;<;;;;;464262
+```
+
 #### The installation processes for Mac OS X and the two Linux distributions are roughly identical.
 ##### 1. Fetch the tar file from the canonical location at NCBI:
 * For Ubuntu,
