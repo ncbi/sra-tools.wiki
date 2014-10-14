@@ -5,7 +5,8 @@ NCBI SRA Toolkit latest release (September 29 2014, version 2.4.1 release) compi
 * [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.1/sratoolkit.2.4.1-ubuntu64.tar.gz)  
 * [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.1/sratoolkit.2.4.1-mac64.tar.gz)  
 * [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.1/sratoolkit.2.4.1-win64.zip)  
-* [vdb-view Windows Installer](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.1.9/vdb-view.2.1.9.zip) is a spreadsheet-like browser for viewing SRA and vdb objects - Windows only  
+* [vdb-view Windows Installer](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.1.9/vdb-view.2.1.9.zip) is a spreadsheet-like browser  
+for viewing SRA and vdb objects - Windows only  
 
 ***
 
@@ -21,9 +22,11 @@ NCBI Decryption Tools latest release binaries and [md5 checksums](http://ftp-tra
 
 ***
 
-Latest Source Code release
+Latest Source Code
 
-* [NCBI SRA Software Development Kit](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.3.5-2/sra_sdk-2.3.5-2.tar.gz) – April 15 2014, version 2.3.5-2 release
+* [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 3 2014, version 1.0.0 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – October 3 2014, version 2.4.2 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – October 3 2014, version 2.4.2 release
 
 
 ***
