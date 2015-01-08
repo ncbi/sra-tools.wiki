@@ -1,6 +1,6 @@
 # SRA Toolkit
 
-NCBI SRA Toolkit latest release (November 14 2014, version 2.4.2-4 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.2-4/md5sum.txt)*  
+NCBI SRA Toolkit latest release (November 14 2014, version 2.4.2--4 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.2-4/md5sum.txt)*  
 * [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.2-4/sratoolkit.2.4.2-centos_linux64.tar.gz)  
 * [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.2-4/sratoolkit.2.4.2-ubuntu64.tar.gz)  
 * [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.2-4/sratoolkit.2.4.2-mac64.tar.gz)  
