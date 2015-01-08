@@ -12,7 +12,7 @@ for viewing SRA and vdb objects - Windows only
 
 NCBI Decryption Tools latest release binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.3/md5sum.txt)*
 * [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.3/decryption.2.4.3-centos_linux64.tar.gz)
-* [CentOS Linux 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.3/decryption.2.4.3-centos_linux32.tar.gz)
+* [CentOS Linux 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.1/decryption.2.4.1-centos_linux32.tar.gz)
 * [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.3/decryption.2.4.3-ubuntu64.tar.gz)
 * [Ubuntu Linux 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.1/decryption.2.4.1-ubuntu32.tar.gz)
 * [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.3/decryption.2.4.3-mac64.tar.gz)
