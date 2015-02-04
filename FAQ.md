@@ -7,6 +7,8 @@ fastq-dump.2.3.1 err: manager not found while constructing path within virtual f
 
 2. [fastq-dump.2.4.2 err: name not found while resolving tree within virtual file system module - failed SRR1237957.sra](#faq2)
 
+3. [fastq-dump.2.4.3 err: data corrupt while executing function within virtual database module - failed SRR1449308\(#faq3)
+
 ***
 
 <a name="faq1"></a>
@@ -26,3 +28,11 @@ _I've searched on google to see if there was anyone who had the same issue, but 
 SRA Toolkit log reports can seem cryptic. This is because most of the text is auto-generated from a 32-bit 5-field code. _(We hope to improve readability in the future!)_
 
 In this case we see that the **resolver** could not locate the object named _SRR1237957**.sra**_ (notice the extension). When the resolver sees a simple accession with the _.sra_ extension, it is treated as a file name in the current working directory. You should use the accession without any extension, or else give a path to the run file if already manually downloaded. See [vdb name resolution](http://github.com/ncbi/ncbi-vdb/wiki/Name-Resolution-Process) for an in-depth description.
+
+***
+
+<a name="faq3"></a>
+**fastq-dump.2.4.3 err: data corrupt while executing function within virtual database module - failed SRR1449308**  
+There was a bug introduced in our networking code that caused us to lose notification of a dropped connection. The result was an attempt to read an empty blob, which in turn resulted in decompression code saying that it was seeing bad data.
+
+In reality, there is nothing wrong with the data, only the retrieval. Get [version 2.4.4](https://github.com/ncbi/sra-tools/wiki/Downloads) instead.
