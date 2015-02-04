@@ -26,7 +26,7 @@ Latest Source Code
 
 * [NGS Software Development Kit](https://github.com/ncbi/ngs) – February 3 2015, version 1.0.2 release
 * [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – February 3 2015, version 2.4.4 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – JFebruary 3 2015, version 2.4.4 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – February 3 2015, version 2.4.4 release
 
 
 ***
