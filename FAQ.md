@@ -7,7 +7,7 @@ fastq-dump.2.3.1 err: manager not found while constructing path within virtual f
 
 2. [fastq-dump.2.4.2 err: name not found while resolving tree within virtual file system module - failed SRR1237957.sra](#faq2)
 
-3. [fastq-dump.2.4.3 err: data corrupt while executing function within virtual database module - failed SRR1449308\(#faq3)
+3. [fastq-dump.2.4.3 err: data corrupt while executing function within virtual database module - failed SRR1449308](#faq3)
 
 ***
 
