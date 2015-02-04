@@ -15,7 +15,7 @@ _fastq-dump.2.3.1 err: manager not found while constructing path within virtual 
 
 The first clue to a problem comes from the tool version. In this case, version **2.3.1** is reporting the problem. We released that on March 5, 2013. _Any tools older than 6 months may not work on newer runs._ You should always download the latest version as your first step.
 
-The reason for this is that the tools found in the SRA Toolkit contain code that would traditionally run within a server somewhere within NCBI. This provides enormous scalability and is one of the reasons the SRA is able to grow at the rates it does. But since the SRA itself is a living, evolving entity, we need to continually update our tools.
+The reason for this is that the tools found in the SRA Toolkit contain code that would traditionally run within a server somewhere inside NCBI. This provides enormous scalability and is one of the reasons the SRA is able to grow at the rates it does. But since the SRA itself is a living, evolving entity, we need to continually update our tools.
 
 ***
 
