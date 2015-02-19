@@ -41,7 +41,8 @@ Maximum file size download limit is 20,971,520KB
 As can be seen from the output above, `prefetch` performs several steps:
 
 1. **check the size of the file being downloaded**  
-If the file is very large, `prefetch` must be given a higher download limit.
+If the file is very large, `prefetch` must be given a higher download limit, e.g.:  
+`$ prefetch --max-size 100000000 SRR1482462`
 
 2. **download the requested file**  
 The file is downloaded using Aspera if available on your system, or HTTP otherwise.
