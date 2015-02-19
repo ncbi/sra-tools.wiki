@@ -10,7 +10,7 @@ OS | are available here
 **Mac OS X** | [sratoolkit.current-mac64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz)
 
 #### For installing on Windows:
-1. Download the above link zip file
+1. Download the zip file from the link given above
 2. Extract it to your desktop, for example
 3. Open a command shell, for example Start/Run `cmd.exe`
 4. `cd` to the directory you extracted the zip file to, for example `Desktop`
