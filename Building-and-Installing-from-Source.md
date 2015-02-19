@@ -29,15 +29,9 @@ By default, configure will select a build-output directory under your `$HOME` an
 6. Make the tools:  
 `$ make`
 
-7. Become root:  
-`$ su`  
+7. Install the tools and configuration as root:  
+`$ sudo make install`  
 `<enter-root-password>`
-
-8. Install the tools and configuration:  
-`# make install`
-
-9. Exit root shell:  
-`# exit`
 
 At this point, the installation should be complete, although you will probably have to login again before all changes take place. If the installation is successful, you should find library code installed and an update to shell variables _(only AFTER logging in again)_. To verify update of your environment:  
 `$ echo $PATH`  # _should now have the path to your installed sra-tools, and_  
