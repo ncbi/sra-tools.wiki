@@ -14,7 +14,7 @@ The majority of **sra-tools** have the ability to locate and download data from 
 This demonstrates using `prefetch` to download a run, in this case over _http_. For higher throughput, **Aspera** downloads can be used if installed on your system.
 
 The actual file has been downloaded to a cache area in your filesystem:  
-`$ srapath SRR000001`
+`$ srapath SRR000001`  
 `/home/you/ncbi/public/sra/SRR000001.sra`
 
 The run file is compressed, occupying about 311M on disk:  
@@ -23,7 +23,7 @@ The run file is compressed, occupying about 311M on disk:
 
 Now convert to fastq _(NOTE - runs downloaded with prefetch are now located by accession)_:  
 `$ sff-dump SRR000001`  
-`Read 470985 spots for SRR000001`
+`Read 470985 spots for SRR000001`  
 `Written 470985 spots for SRR000001`
 
 This run contains 454 data with signals. Here it is in SFF format (about 746M):  
@@ -68,7 +68,7 @@ Looking at the _fastq_ file, we can see it is complete:
 `$ expr 1883940 / 4`  
 `470985`
 
-Notice that the fastq is slightly _smaller_ than the original SRA file. This is due to the fact that the SRA file also carries 454 **signal** and **clipping** data, as well as inlined **linker** sequences that are not used by fastq.
+Notice that the fastq is slightly _smaller_ than the original SRA file. This is due to the fact that this SRA file also carries 454 **signal** and **clipping** data, as well as inlined **linker** sequences that are not used by fastq. *(This is true for all data submitted as SFF)*
 
 Let's look again at the cache contents:  
 `$ cache-mgr --report`  
