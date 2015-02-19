@@ -4,12 +4,15 @@ At the risk of starting this page off on a negative note, **please do not downlo
 
 The supported means of downloading SRA data is to use the tool `prefetch` included in the _SRA Toolkit_. Data may also be **downloaded on demand** [_(see our Wiki page)_](https://github.com/ncbi/sra-tools/wiki/Download-On-Demand) over HTTP. The decision of which method to use depends upon your circumstances and in some cases the amount of data you will actually use from an SRA file.
 
-access method|supports Aspera|supports HTTP|partial download|VDB name resolution|cache|dbGaP|Kart files
--------------|---------------|-------------|----------------|-------------------|-----|-----|----------
-prefetch |  yes | yes | no | yes | yes | yes | yes
-on-demand | no | yes | yes | yes | yes | yes | no
-wget | no | yes | no | no | no | no | no
-ascp | yes | no | no | no | no | no | no
+feature | prefetch | on-demand | wget | ascp
+--------|----------|-----------|------|-----
+supports Aspera | yes | no | no | yes
+supports HTTP | yes | yes | yes | no
+partial download | no | yes | no | no
+VDB name resolution | yes | yes | no | no
+VDB cache | yes | yes | no | no
+dbGaP authorization | yes | yes | no | no
+Kart files | yes | no | no | no
 
 As an example of `prefetch` usage:
 ```
