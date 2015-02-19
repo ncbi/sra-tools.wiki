@@ -68,7 +68,7 @@ Looking at the _fastq_ file, we can see it is complete:
 `$ expr 1883940 / 4`  
 `470985`
 
-Notice that the fastq is slightly _smaller_ than the original SRA file. This is due to the fact that this SRA file also carries 454 **signal** and **clipping** data, as well as inlined **linker** sequences that are not used by fastq. *(This is true for all data submitted as SFF)*
+Notice that the fastq is slightly _smaller_ than the original SRA file. This is due to the fact that this SRA file also carries 454 **signal** and **clipping** data, as well as inlined **linker** sequences that are not used by fastq. *(This is true for all data submitted as SFF.)*
 
 Let's look again at the cache contents:  
 `$ cache-mgr --report`  
