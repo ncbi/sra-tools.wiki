@@ -55,6 +55,6 @@ Most SRA files require additional sequence files in order to reconstruct origina
 
 5. **access _dbGaP_ encrypted data**  
 `prefetch` will make use of download and decryption keys that have been added to SRA Toolkit configuration to obtain authorization for the download in addition to performing all of the steps above.
-N.B. In order to access _dbGaP_ data, you will need to change directory or "cd" to the _dbGaP_ project's workspace.
+(N.B. In order to access _dbGaP_ data, you will need to change directory or "cd" to the _dbGaP_ project's workspace.)
 
 `prefetch` will also operate on existing, previously downloaded files to recursively download any missing external reference sequences.
