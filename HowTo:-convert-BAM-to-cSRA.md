@@ -45,7 +45,7 @@ The following example shows mappings between ambiguous (but common) numeric refe
     `22	CM000684.1`  
     `X	CM000685.1`  
     `Y	CM000686.1`  
-    `MT	NC_012920.1	CIRCULAR`  
+    `MT	NC_012920.1`  
 
 3. pre-flight your configuration  
 `$ bam-load --only-verify -o output -k input.bam.cfg input.bam`  
