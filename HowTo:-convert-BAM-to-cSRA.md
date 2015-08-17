@@ -19,6 +19,8 @@ c. the first column is RNAME as used in the BAM file
 d. the second column is either an SRA reference accession or a local sequence name.  
 If the column holds an SRA reference, *bam-load* will attempt to remotely fetch it if the toolkit is configured for remote access. Otherwise, the local sequence name will be the base name of a FASTA file, without extension or directory path.  
 e. the third column (optional) may contain the word `CIRCULAR` (all-caps) if the reference is circular.  
+.  
+The following example shows mappings between ambiguous (but common) numeric reference designations in column one to fully specified accession numbers in column two:  
     `1	CM000663.1`  
     `2	CM000664.1`  
     `3	CM000665.1`  
