@@ -19,31 +19,31 @@ c. the first column is RNAME as used in the BAM file
 d. the second column is either an SRA reference accession or a local sequence name.  
 If the column holds an SRA reference, *bam-load* will attempt to remotely fetch it if the toolkit is configured for remote access. Otherwise, the local sequence name will be the base name of a FASTA file, without extension or directory path.  
 e. the third column (optional) may contain the word `CIRCULAR` (all-caps) if the reference is circular.  
-    1	CM000663.1  
-    2	CM000664.1  
-    3	CM000665.1  
-    4	CM000666.1  
-    5	CM000667.1  
-    6	CM000668.1  
-    7	CM000669.1  
-    8	CM000670.1  
-    9	CM000671.1  
-    10	CM000672.1  
-    11	CM000673.1  
-    12	CM000674.1  
-    13	CM000675.1  
-    14	CM000676.1  
-    15	CM000677.1  
-    16	CM000678.1  
-    17	CM000679.1  
-    18	CM000680.1  
-    19	CM000681.1  
-    20	CM000682.1  
-    21	CM000683.1  
-    22	CM000684.1  
-    X	CM000685.1  
-    Y	CM000686.1  
-    MT	NC_012920.1	CIRCULAR  
+    `1	CM000663.1`  
+    `2	CM000664.1`  
+    `3	CM000665.1`  
+    `4	CM000666.1`  
+    `5	CM000667.1`  
+    `6	CM000668.1`  
+    `7	CM000669.1`  
+    `8	CM000670.1`  
+    `9	CM000671.1`  
+    `10	CM000672.1`  
+    `11	CM000673.1`  
+    `12	CM000674.1`  
+    `13	CM000675.1`  
+    `14	CM000676.1`  
+    `15	CM000677.1`  
+    `16	CM000678.1`  
+    `17	CM000679.1`  
+    `18	CM000680.1`  
+    `19	CM000681.1`  
+    `20	CM000682.1`  
+    `21	CM000683.1`  
+    `22	CM000684.1`  
+    `X	CM000685.1`  
+    `Y	CM000686.1`  
+    `MT	NC_012920.1	CIRCULAR`  
 
 3. pre-flight your configuration  
 `$ bam-load --only-verify -o output -k input.bam.cfg input.bam`  
