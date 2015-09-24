@@ -1,8 +1,8 @@
 # SRA Toolkit
 
-NCBI SRA Toolkit latest release (September 18 2015, version 2.5.4 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4/md5sum.txt)*
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4/sratoolkit.2.5.4-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4/sratoolkit.2.5.4-ubuntu64.tar.gz)
+NCBI SRA Toolkit latest release (September 24 2015, version 2.5.4-1 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4-1/md5sum.txt)*
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4-1/sratoolkit.2.5.4-1-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4-1/sratoolkit.2.5.4-1-ubuntu64.tar.gz)
 * [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4/sratoolkit.2.5.4-mac64.tar.gz)
 * [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.5.4/sratoolkit.2.5.4-win64.zip)
 * [vdb-view Windows Installer](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.1.9/vdb-view.2.1.9.zip) is a spreadsheet-like browser
