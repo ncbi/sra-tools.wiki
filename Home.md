@@ -2,7 +2,11 @@ Welcome to the **sra-tools** wiki!
 
 This repository contains sources for the tools previously contained in _sratoolkit_. The latter is deprecated and will be removed on March 1st, 2015.
 
-Release 2.4.5 is expected later this afternoon (Monday, Feb. 23) Eastern time. It contains further improvements in handling dropped connections, which in certain instances would trigger a hang rather than a reset.
+The latest binary release is 2.5.4-1.
+
+***
+
+Release 2.4.5 was published on February 23, 2015. It contains further improvements in handling dropped connections, which in certain instances would trigger a hang rather than a reset.
 
 Release 2.4.5 also contains expanded support for the NGS 1.1 API, that will also be released later today, completing the functionality to include pileup.
 
