@@ -2,7 +2,9 @@ Welcome to the **sra-tools** wiki!
 
 This repository contains sources for the tools previously contained in _sratoolkit_. The latter is deprecated and will be removed on March 1st, 2015.
 
-The latest binary release is 2.5.4-1.
+***
+
+The latest release of NCBI SRA Toolkit binaries is available on https://github.com/ncbi/sra-tools/wiki/Downloads
 
 ***
 
