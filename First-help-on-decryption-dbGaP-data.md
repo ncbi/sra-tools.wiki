@@ -1,4 +1,4 @@
-*Question*: I am trying to decrypt some files a dbGaP project.
+_Question_: I am trying to decrypt some files a dbGaP project.
 I did a reserch and found some instructions on the site of NCBI and on the Web.
 I try to fllow these instructions but still cannot decrypt the data.
 Please help.
