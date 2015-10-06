@@ -1,9 +1,9 @@
-*_Question_*: I am trying to decrypt some files a dbGaP project.
+**Question**: *I am trying to decrypt some files a dbGaP project.
 I did a reserch and found some instructions on the site of NCBI and on the Web.
 I try to fllow these instructions but still cannot decrypt the data.
-Please help.
+Please help.*
 
-*_Answer*_: Troubleshooting step number one: first of all let us make sure we do not follow wrong instructions found on the Web. NEVER SET VDB_PWFILE!!!
+**Answer**: Troubleshooting step number one: first of all let us make sure we do not follow wrong instructions found on the Web. NEVER SET VDB_PWFILE!!!
 
 You van find non-NCBI guides how to decrypt dbGaP data.
 They mention that there is a required step to decrypt the data and this step is missed in NCBI documents: to set VDB_PWFILE environment variable.
