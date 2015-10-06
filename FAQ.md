@@ -11,7 +11,7 @@ fastq-dump.2.3.1 err: manager not found while constructing path within virtual f
 
 ***
 
-Resolving a common problem with decryption of dbGaP data:
+***Resolving a common problem with decryption of dbGaP data:
 
 4.  [I am trying to decrypt some files a dbGaP project and it does not work](https://github.com/ncbi/sra-tools/wiki/First-help-on-decryption-dbGaP-data)
 
