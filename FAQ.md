@@ -15,6 +15,8 @@ Resolving a common problem with decryption of dbGaP data:
 
 4.  [I am trying to decrypt some files a dbGaP project and it does not work](https://github.com/ncbi/sra-tools/wiki/First-help-on-decryption-dbGaP-data)
 
+***
+
 <a name="faq1"></a>
 **I’m trying to convert sra file to fastq using fast-dump in sratoolkit.2.3.1, but error reported like:**  
 _fastq-dump.2.3.1 err: manager not found while constructing path within virtual file system module - failed_
