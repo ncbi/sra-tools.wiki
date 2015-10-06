@@ -2,7 +2,7 @@
 I did a reserch and found some instructions on the site of NCBI and on the Web.
 I try to fllow these instructions but still cannot decrypt the data.
 Please help.*
-
+***
 **Answer**: Troubleshooting step number one: first of all let us make sure we do not follow wrong instructions found on the Web. NEVER SET VDB_PWFILE!!!
 
 You van find non-NCBI guides how to decrypt dbGaP data.
