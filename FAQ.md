@@ -1,6 +1,6 @@
 We receive email just about every day with a problem report. These generally fall into a small handful of categories, so today we will start posting some as generalized questions and answers.
 
-Nearly all questions involve the use of `fastq-dump`.
+***Nearly all questions involve the use of `fastq-dump`.***
 
 1. ["I’m trying to convert sra file to fastq using fast-dump in sratoolkit.2.3.1, but error reported like:  
 fastq-dump.2.3.1 err: manager not found while constructing path within virtual file system module - failed"](#faq1)
@@ -8,8 +8,6 @@ fastq-dump.2.3.1 err: manager not found while constructing path within virtual f
 2. [fastq-dump.2.4.2 err: name not found while resolving tree within virtual file system module - failed SRR1237957.sra](#faq2)
 
 3. [fastq-dump.2.4.3 err: data corrupt while executing function within virtual database module - failed SRR1449308](#faq3)
-
-***
 
 ***Resolving a common problem with decryption of dbGaP data:***
 
