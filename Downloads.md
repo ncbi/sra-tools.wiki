@@ -1,11 +1,10 @@
 # SRA Toolkit
 
-NCBI SRA Toolkit latest release (July 14, 2016, version 2.7.0 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/md5sum.txt)*
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/sratoolkit.2.7.0-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/sratoolkit.2.7.0-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/sratoolkit.2.7.0-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/sratoolkit.2.7.0-win64.zip)
-* [vdb-view Windows Installer](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.1.9/vdb-view.2.1.9.zip) is a spreadsheet-like browser for viewing SRA and vdb objects - Windows only
+NCBI SRA Toolkit latest release (October 7, 2016, version 2.8.0 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/md5sum.txt)*
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/sratoolkit.2.8.0-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/sratoolkit.2.8.0-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/sratoolkit.2.8.0-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/sratoolkit.2.8.0-win64.zip)
 
 ***
 
@@ -16,23 +15,11 @@ Builds of Third Party Software Tools and [md5 checksums](http://ftp-trace.ncbi.n
 
 ***
 
-NCBI Decryption Tools latest release binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/md5sum.txt)*
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/decryption.2.7.0-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/decryption.2.7.0-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/decryption.2.7.0-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/decryption.2.7.0-win64.zip)
-* [MS Windows 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/decryption.2.7.0-win32.zip)
-* [CentOS Linux 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.5/decryption.2.4.5-centos_linux32.tar.gz)
-* [Ubuntu Linux 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.5/decryption.2.4.5-ubuntu32.tar.gz)
-* [MacOS 32 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.4.5/decryption.2.4.5-mac32.tar.gz)
-
-***
-
 Latest Source Code
 
-* [NGS Software Development Kit](https://github.com/ncbi/ngs) – July 14, 2016, version 1.2.5 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – July 14, 2016, version 2.7.0 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – July 14, 2016, version 2.7.0 release
+* [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 7, 2016, version 1.3.0 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – October 7, 2016, version 2.8.0 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – October 7, 2016, version 2.8.0 release
 
 
 ***
