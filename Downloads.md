@@ -8,10 +8,10 @@ NCBI SRA Toolkit latest release (October 7, 2016, version 2.8.0 release) compile
 
 ***
 
-Builds of Third Party Software Tools and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.6.3/md5sum.txt)*:
+Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ) and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.6.3/md5sum.txt)*:
 
 * [Genome Analysis Toolkit (GATK) version 3.6-6](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/GenomeAnalysisTK.jar) - including direct support of SRA
-* [HISAT2 version 2.0.5](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.7.0/hisat2-2.0.5-64.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture (OLD BUILD - NEW VERSION PENDING)
+* [HISAT2 version 2.0.5](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.0/hisat2-2.0.5-64-ngs.1.3.0.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture (OLD BUILD - NEW VERSION PENDING)
 
 ***
 
