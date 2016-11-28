@@ -1,6 +1,6 @@
 We receive email just about every day with a problem report. These generally fall into a small handful of categories, so today we will start posting some as generalized questions and answers.
 
-1. ["I am trying to run any command from sra-tools and it fails"](#faq1)
+1. ["I am trying to run any command from sra-tools and it fails."](#faq1)
 
 ***Nearly all other questions involve the use of `fastq-dump`.***
 
