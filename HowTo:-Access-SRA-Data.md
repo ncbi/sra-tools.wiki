@@ -45,7 +45,7 @@ If the file is very large, `prefetch` must be given a higher download limit, e.g
 `$ prefetch --max-size 100000000 SRR1482462`
 
 2. **download the requested file**  
-The file is downloaded using Aspera if available on your system, or HTTP otherwise.
+The file is downloaded using Aspera if available on your system, or HTTPS otherwise.
 
 3. **put the file into its proper place**  
 The file is downloaded into your designated cache area. This permits [**VDB** name resolution](https://github.com/ncbi/ncbi-vdb/wiki/Name-Resolution-Process) to work as designed.
