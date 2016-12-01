@@ -1,5 +1,8 @@
 Welcome to the **sra-tools** wiki!
 
+## BLACKOUT TEST:
+At 10:00 AM EST on December 1, 2016 we began conducting a blackout test that only allows HTTPS access. This test is currently in progress. If you are experiencing errors using components of _The SRA Toolkit_ and have **not** upgraded to version 2.8.0, please do so ASAP. **If you are using 2.8.0 and experiencing problems, please report them to us immediately** either here on GitHub or by writing to us at sra-tools@ncbi.nlm.nih.gov.
+
 ## ATTENTION:
 _The SRA Toolkit_ has transitioned to all HTTPS access with release, 2.8.0, released on October 7, 2016. It is critically important that you update all of your binaries and your configuration files, because your old binaries will stop working as of December 30, 2016.
 
