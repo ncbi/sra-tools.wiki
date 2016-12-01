@@ -2,18 +2,18 @@
 
 The majority of **sra-tools** have the ability to locate and download data from the NCBI SRA on-demand, removing the need for a separate download step, and most importantly downloading only the data that are required. This feature can reduce the bandwidth, storage, and time taken to perform tasks that use less than 100% of the data contained in a run.
 
-**sra-tools** utilize [**VDB** name resolution](https://github.com/ncbi/ncbi-vdb/wiki/Name-Resolution-Process), enabling them to accept simple accessions as parameters instead of filesystem paths. The **VDB** name resolver will generate _URLs_ into the NCBI SRA for any object not found locally, allowing the object to be opened and retrieved over _http_.
+**sra-tools** utilize [**VDB** name resolution](https://github.com/ncbi/ncbi-vdb/wiki/Name-Resolution-Process), enabling them to accept simple accessions as parameters instead of filesystem paths. The **VDB** name resolver will generate _URLs_ into the NCBI SRA for any object not found locally, allowing the object to be opened and retrieved over _https_.
 
 ***
 #### Example 1 - Download Then Convert
 ```
 $ prefetch SRR000001
-Maximum file size download limit is 20,971,520KB
-2014-11-19T21:43:51 prefetch.2.4.2: 1) Downloading 'SRR000001'...
-2014-11-19T21:43:51 prefetch.2.4.2:  Downloading via http...
-2014-11-19T21:45:16 prefetch.2.4.2: 1) 'SRR000001' was downloaded successfully
+
+2016-12-01T15:51:52 prefetch.2.8.0: 1) Downloading 'SRR000001'...
+2016-12-01T15:51:52 prefetch.2.8.0:  Downloading via http...
+2016-12-01T15:52:22 prefetch.2.8.0: 1) 'SRR000001' was downloaded successfully
 ```
-This demonstrates using `prefetch` to download a run, in this case over _http_. For higher throughput, **Aspera** downloads can be used if installed on your system.
+This demonstrates using `prefetch` to download a run, in this case over _https_. _[NB - the tool still states that it is using **http** even though it may be using **https**. This is a cosmetic defect and will be fixed in the next release.]_ For higher throughput, **Aspera** downloads can be used if installed on your system.
 
 The actual file has been downloaded to a cache area in your filesystem:  
 ```
@@ -68,7 +68,7 @@ $ cache-mgr --clear
 Now, we can run `fastq-dump` on the accession without prior download. To verify that the run will be found remotely, we can use `srapath` to tell us where the **complete** object is located:  
 ```
 $ srapath SRR000001
-http://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR000/SRR000001/SRR000001.sra
+https://sra-download.ncbi.nlm.nih.gov/srapub/SRR000001
 ```
 
 We see that the path is now remote. Let's convert on-the-fly:  
