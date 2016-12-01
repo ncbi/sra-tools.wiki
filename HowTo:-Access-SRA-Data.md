@@ -2,12 +2,12 @@
 
 At the risk of starting this page off on a negative note, **please do not download data using generic tools** such as **ftp**, **wget**, etc. Doing so can create incomplete images and complicate problem diagnosis.
 
-The supported means of downloading SRA data is to use the tool `prefetch` included in the _SRA Toolkit_. Data may also be **downloaded on demand** [_(see our Wiki page)_](https://github.com/ncbi/sra-tools/wiki/Download-On-Demand) over HTTP. The decision of which method to use depends upon your circumstances and in some cases the amount of data you will actually use from an SRA file.
+The supported means of downloading SRA data is to use the tool `prefetch` included in the _SRA Toolkit_. Data may also be **downloaded on demand** [_(see our Wiki page)_](https://github.com/ncbi/sra-tools/wiki/Download-On-Demand) over HTTPS. The decision of which method to use depends upon your circumstances and in some cases the amount of data you will actually use from an SRA file.
 
 feature | prefetch | on-demand | wget | ascp
 --------|----------|-----------|------|-----
 supports Aspera | yes | no | no | yes
-supports HTTP | yes | yes | yes | no
+supports HTTPS | yes | yes | yes | no
 partial download | no | yes | no | no
 VDB name resolution | yes | yes | no | no
 VDB cache | yes | yes | no | no
