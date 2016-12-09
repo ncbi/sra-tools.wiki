@@ -1,5 +1,11 @@
 Welcome to the **sra-tools** wiki!
 
+## UPDATE YOUR SOFTWARE TO 2.8.0 !!!
+The old binaries cannot access NCBI resources anymore.
+
+If you run a tool and see a message that contains "error ... - failed to resolve ... - Obsolete software. See https://github.com/ncbi/sra-tools/wiki ..."
+- you are running and old version of sra toolkit - please update to 2.8.0.
+
 ## BLACKOUT TEST:
 At 10:00 AM EST on December 1, 2016 we began conducting a blackout test that only allows HTTPS access. This test is currently in progress. If you are experiencing errors using components of _The SRA Toolkit_ and have **not** upgraded to version 2.8.0, please do so ASAP. **If you are using 2.8.0 and experiencing problems, please report them to us immediately** either here on GitHub or by writing to us at sra-tools@ncbi.nlm.nih.gov.
 
