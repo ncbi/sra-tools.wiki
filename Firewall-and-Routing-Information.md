@@ -2,7 +2,10 @@
 
 The **SRA Toolkit** makes use of some network services at NCBI. The purpose of this page is to document connections, IP addresses, ports, and expectations.
 
-Any tool that accesses a run by accession is likely to contact "https://www.ncbi.nlm.nih.gov/Traces/names/names.cgi" to request resolution of the raw accession into a URL. The exact URL returned depends upon the accession requested, and whether the run is public or protected _(dbGaP)_. An example URL might be "https://sra-download.ncbi.nlm.nih.gov/srapub/SRR000123".
+Any tool that accesses a run by accession is likely to contact  
+"https://www.ncbi.nlm.nih.gov/Traces/names/names.cgi"  
+to request resolution of the raw accession into a URL. The exact URL returned depends upon the accession requested, and whether the run is public or protected _(dbGaP)_. An example URL might be  
+"https://sra-download.ncbi.nlm.nih.gov/srapub/SRR000123".
 
 ## Servers
 1. dns1-ncbi.ncbi.nlm.nih.gov
