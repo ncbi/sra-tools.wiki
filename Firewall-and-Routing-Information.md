@@ -23,7 +23,7 @@ When using `ascp` via `prefetch`, an example URL might be
 11. eutils.ncbi.nlm.nih.gov
 
 ## Ports
-All tools will utilize some combination of the name servers for _NCBI_ and _NIH_. They will of course need UDP and TCP ports for **domain** _(53)_ to be open.
+All tools will utilize some combination of DNS servers for _NCBI_ and _NIH_. They will of course need UDP and TCP ports for **domain** _(53)_ to be open.
 
 The general rule for **SRA Toolkit** tools is that they will use the **https** _(443)_ port for TCP communications. One tool _(test-sra)_ will make use of the **http** _(80)_ port for testing, and one tool _(prefetch)_ can make use of the **ascp** tool, which has its own usage requirements. **ascp** uses UDP ports 33001-33009 for data transfer.
 
@@ -44,36 +44,36 @@ Here are current resolutions:
 * 130.14.29.110
 
 ### sra-download.ncbi.nlm.nih.gov
-* 165.112.9.231
-* 165.112.9.232
 * 130.14.250.24
 * 130.14.250.25
 * 130.14.250.26
 * 130.14.250.27
+* 165.112.9.231
+* 165.112.9.232
 
 ### gap-download.ncbi.nlm.nih.gov
-* 165.112.9.233
-* 165.112.9.234
 * 130.14.250.14
 * 130.14.250.15
 * 130.14.250.16
 * 130.14.250.17
+* 165.112.9.233
+* 165.112.9.234
 
 ### ftp-trace.ncbi.nlm.nih.gov
 _used by test-sra_
-* 165.112.9.228
-* 165.112.9.229
-* 165.112.9.230
 * 130.14.250.10
 * 130.14.250.11
 * 130.14.250.12
 * 130.14.250.13
 * 130.14.250.17
+* 165.112.9.228
+* 165.112.9.229
+* 165.112.9.230
 
 ### trace.ncbi.nlm.nih.gov
 _used by test-sra and ngs_
-* 165.112.7.16
 * 130.14.29.113
+* 165.112.7.16
 
 ### eutils.ncbi.nlm.nih.gov
 * 130.14.29.110
