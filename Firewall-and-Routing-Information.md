@@ -5,7 +5,9 @@ The **SRA Toolkit** makes use of some network services at NCBI. The purpose of t
 Any tool that accesses a run by accession is likely to contact  
 "https://www.ncbi.nlm.nih.gov/Traces/names/names.cgi"  
 to request resolution of the raw accession into a URL. The exact URL returned depends upon the accession requested, and whether the run is public or protected _(dbGaP)_. An example URL might be  
-"https://sra-download.ncbi.nlm.nih.gov/srapub/SRR000123".
+"https://sra-download.ncbi.nlm.nih.gov/srapub/SRR000123".  
+When using `ascp` via `prefetch`, an example URL might be  
+"fasp://dbtest@sra-download.ncbi.nlm.nih.gov:data/sracloud/srapub/SRR000002".
 
 ## Servers
 1. dns1-ncbi.ncbi.nlm.nih.gov
@@ -30,6 +32,7 @@ During this period when we are still waiting for software in the field to be upd
 ## Subnets
 
 * 130.14.0.0/16, netmask 255.255.0.0
+* 165.112.7.0/24, netmask 255.255.255.0
 * 165.112.9.0/24, netmask 255.255.255.0
 
 ## IP Addresses
