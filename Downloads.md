@@ -18,8 +18,8 @@ Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ) and 
 Latest Source Code
 
 * [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 7, 2016, version 1.3.0 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – December 22, 2016, version 2.8.1 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – December 22, 2016, version 2.8.1 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – December 23, 2016, version 2.8.1 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – January 19, 2017, version 2.8.1-2 release
 
 
 ***
