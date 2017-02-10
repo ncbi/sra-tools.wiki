@@ -1,10 +1,10 @@
 # SRA Toolkit
 
-NCBI SRA Toolkit latest release (January 19, 2017, version 2.8.1-2 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-2/md5sum.txt)*
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-2/sratoolkit.2.8.1-2-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-2/sratoolkit.2.8.1-2-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-2/sratoolkit.2.8.1-2-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-2/sratoolkit.2.8.1-2-win64.zip)
+NCBI SRA Toolkit latest release (February 10, 2017, version 2.8.1-3 release) compiled binaries and [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/md5sum.txt)*
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-win64.zip)
 
 ***
 
@@ -18,8 +18,8 @@ Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ) and 
 Latest Source Code
 
 * [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 7, 2016, version 1.3.0 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – December 23, 2016, version 2.8.1 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – January 19, 2017, version 2.8.1-2 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – February 10, 2017, version 2.8.1-3 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – February 10, 2017, version 2.8.1-3 release
 
 
 ***
