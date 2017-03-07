@@ -2,11 +2,11 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of February 10, 2017, version 2.8.1-3:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/sratoolkit.2.8.1-3-win64.zip)
+Compiled binaries of March 7, 2017, version 2.8.2:
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-win64.zip)
 
 ***
 ## Third Party Software
@@ -20,10 +20,10 @@ Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ):
 ## Latest Source Code
 
 * [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 7, 2016, version 1.3.0 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – February 10, 2017, version 2.8.1-3 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – February 10, 2017, version 2.8.1-3 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – March 7, 2017, version 2.8.2 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – March 7, 2017, version 2.8.2 release
 
 
 ***
 ## File checksums
-You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.1-3/md5sum.txt) computed using _**md5sum -b**_
+You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/md5sum.txt) computed using _**md5sum -b**_
