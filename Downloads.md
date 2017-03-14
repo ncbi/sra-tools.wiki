@@ -2,11 +2,11 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of March 7, 2017, version 2.8.2:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/sratoolkit.2.8.2-win64.zip)
+Compiled binaries of March 14, 2017, version 2.8.2-1:
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-win64.zip)
 
 ***
 ## Third Party Software
@@ -21,7 +21,7 @@ Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ):
 
 * [NGS Software Development Kit](https://github.com/ncbi/ngs) – October 7, 2016, version 1.3.0 release
 * [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – March 7, 2017, version 2.8.2 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – March 7, 2017, version 2.8.2 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – March 14, 2017, version 2.8.2-1 release
 
 
 ***
