@@ -26,4 +26,4 @@ Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ):
 
 ***
 ## File checksums
-You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2/md5sum.txt) computed using _**md5sum -b**_
+You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/md5sum.txt) computed using _**md5sum -b**_
