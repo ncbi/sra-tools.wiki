@@ -9,6 +9,11 @@ Compiled binaries of March 14, 2017, version 2.8.2-1:
 * [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.8.2-1/sratoolkit.2.8.2-1-win64.zip)
 
 ***
+## Magic-BLAST
+Magic-BLAST is a tool for mapping large next-generation RNA or DNA sequencing runs against a whole genome or transcriptome
+* Magic-BLAST executables for LINUX, MacOSX, and Windows as well as the source files are available on the [FTP site](https://ftp.ncbi.nlm.nih.gov/blast/executables/magicblast/LATEST)
+* Read more about Magic BLAST on the [FTP site](https://ftp.ncbi.nlm.nih.gov/blast/executables/magicblast/README)
+***
 ## Third Party Software
 
 Builds of Third Party Software Tools with SRA support ( NGS 1.3.0 release ):
