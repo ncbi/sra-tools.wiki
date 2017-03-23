@@ -1,4 +1,5 @@
 Packages `ngs-sdk`, `ncbi-vdb`, `sra-tools` have some unusual configure options.
+
 Here we will try to explain them.
 # Dependencies
 `ncbi-vdb` package depends on `ngs-sdk`, `sra-tools` – on `ngs-sdk` and `ncbi-vdb`.
