@@ -13,6 +13,7 @@ You can change it by using `--build-prefix`, but then - you should tell `sra-too
 Default recommended locations of source files of `ngs`/`ncbi-vdb`/`sra-tools` is:
 
 `ngs`/`ncbi-vdb`/`sra-tools` packages should be located in subdirectories named `ngs`, `ncbi-vdb`, `sra-tools` inside of the same directory.
+
 Usually it is done automatically by running: `git clone https://github.com/ncbi/ngs.git ; git clone https://github.com/ncbi/ncbi-vdb.git ; git clone https://github.com/ncbi/sra-tools.git`
 
 Then you should see the following:
