@@ -36,7 +36,7 @@ Then you should see the following:
 
 If you create repositories as described above and run `./configure` and `make` in each of `ngs`/`ncbi-vdb`/`sra-tools` subdirectories – each of them should find all required files from `ngs`/`ncbi-vdb`.
 # Non-standard location of `ngs-sdk`/`ncbi-vdb`
-If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not standard (see above), you need to specify it:
+If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not standard (see above), you need to specify them:
 
 Examples:
 * `ngs-sdk` is in `~/1/ngs-1.3.0/ngs-sdk`
