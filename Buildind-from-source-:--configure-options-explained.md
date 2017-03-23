@@ -34,7 +34,7 @@ Then you should see the following:
 
 `build configure Makefile setup test CHANGES.md LICENSE shared tools …`
 
-If you create repositories as described above and run `configure` and `make` in each of `ngs`/`ncbi-vdb`/`sra-tools` subdirectories – each of them should find all required files from `ngs`/`ncbi-vdb`.
+If you create repositories as described above and run `./configure` and `make` in each of `ngs`/`ncbi-vdb`/`sra-tools` subdirectories – each of them should find all required files from `ngs`/`ncbi-vdb`.
 # Non-standard location of `ngs-sdk`/`ncbi-vdb`
 If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not standard (see above), you need to specify it:
 
