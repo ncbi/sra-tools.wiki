@@ -43,3 +43,38 @@ or
 
     cd ~/1/ngs-1.3.0/ngs-sdk && ./configure --prefix=~/ngs-sdk && make default install
     cd ~/2/ncbi-vdb-2.8.0 && ./configure --with-ngs-sdk-prefix=~/ngs-sdk
+### Configuring sra-tools
+`sra-tools` needs to find `ngs-sdk` package and `ncbi-vdb`'s sources and build results.
+
+    cd ~/1/ngs-1.3.0/ngs-sdk
+    ./configure --build-prefix=~/ngs-sdk-build --prefix=~/ngs-sdk && make default install
+    cd ~/2/ncbi-vdb-2.8.0
+    ./configure --with-ngs-sdk-prefix=~/ngs-sdk --build-prefix=~/ncbi-vdb-build && make
+    cd ~/3/sra-tools.2.8.0
+    ./configure --with-ngs-sdk-prefix=~/ngs-sdk --with-ncbi-vdb-sources=~/2/ncbi-vdb-2.8.0 --with-ncbi-vdb-build=~/ncbi-vdb-build
+# Configure options are sticky!
+Configure options are sticky. Running configure without options will use the options that you used the last time.
+
+Example:
+
+`./configure –with-debug # will  configure with debug :)`
+
+If next time you run
+
+`./configure # it will use the same options ( same as ./configure –with-debug)`
+
+To clear the saved options and all generated files run “./configure --clear”.
+
+To check current configuration information and options you used run:
+
+`./configure –status`
+# Prefix
+`--prefix=_directory_`
+
+Standard option - Install machine-independent data file's in subdirectories of _directory_.
+
+Examples of subdirectories are: `bin include  lib64  lib32 share`
+# Optional Packages
+Some tools and libraries depend on third party libraries and development headers (`libxml2`, `libhdf5`, ...). By default configure will attempt to utilize them from your system if they can be located.
+
+You can provide their location by specifying one of the options: `--with-hdf5-prefix`, `--with-xml2-prefix`, etc.
