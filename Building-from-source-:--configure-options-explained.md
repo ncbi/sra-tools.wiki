@@ -18,22 +18,14 @@ Usually it is done automatically by running: `git clone https://github.com/ncbi/
 
 Then you should see the following:
 
-`$ ls`
-
-`ncbi-vdb  ngs  sra-tools`
-
-`$ ls ngs`
-
-`CHANGES.md  LICENSE  Makefile  ngs-bam  ngs-java  ngs-python  ngs-sdk  …`
-
-`$ ls ncbi-vdb`
-
-`build configure libs setup CHANGES.md interfaces LICENSE Makefile test …`
-
-`$ ls sra-tools`
-
-`build configure Makefile setup test CHANGES.md LICENSE shared tools …`
-
+    $ ls
+    ncbi-vdb  ngs  sra-tools
+    $ ls ngs
+    CHANGES.md  LICENSE  Makefile  ngs-bam  ngs-java  ngs-python  ngs-sdk  …
+    $ ls ncbi-vdb
+    build configure libs setup CHANGES.md interfaces LICENSE Makefile test …
+    $ ls sra-tools
+    build configure Makefile setup test CHANGES.md LICENSE shared tools …
 If you create repositories as described above and run `./configure` and `make` in each of `ngs`/`ncbi-vdb`/`sra-tools` subdirectories – each of them should find all required files from `ngs`/`ncbi-vdb`.
 # Non-standard location of `ngs-sdk`/`ncbi-vdb`
 If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not standard (see above), you need to specify them:
