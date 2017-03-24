@@ -42,7 +42,7 @@ Examples:
 * `ngs-sdk` is in `~/1/ngs-1.3.0/ngs-sdk`
 * `ncbi-vdb` is in `~/2/ncbi-vdb-2.8.0`
 * `sra-tools` in `~/3/sra-tools.2.8.0`
-## ncbi-vdb
+## Configuring ncbi-vdb
 `ncbi-vdb/configure` requires to find header files of `ngs-sdk`:
 
 `~/2/ncbi-vdb-2.8.0/configure --with-ngs-sdk-prefix=~/1/ngs-1.3.0/ngs-sdk`
