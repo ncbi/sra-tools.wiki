@@ -30,11 +30,11 @@ If you create repositories as described above and run `./configure` and `make` i
 # Non-standard location of `ngs-sdk`/`ncbi-vdb`
 If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not standard (see above), you need to specify them:
 
-Examples:
+## Examples:
 * `ngs-sdk` is in `~/1/ngs-1.3.0/ngs-sdk`
 * `ncbi-vdb` is in `~/2/ncbi-vdb-2.8.0`
 * `sra-tools` in `~/3/sra-tools.2.8.0`
-## Configuring ncbi-vdb
+### ## Configuring ncbi-vdb
 `ncbi-vdb/configure` requires to find header files of `ngs-sdk`:
 
 `~/2/ncbi-vdb-2.8.0/configure --with-ngs-sdk-prefix=~/1/ngs-1.3.0/ngs-sdk`
