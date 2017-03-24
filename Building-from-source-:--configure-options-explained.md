@@ -37,7 +37,7 @@ If location of `ngs-sdk`/`ncbi-vdb` or their build output directory is not stand
 ### Configuring ncbi-vdb
 `ncbi-vdb/configure` requires to find header files of `ngs-sdk`:
 
-`~/2/ncbi-vdb-2.8.0/configure --with-ngs-sdk-prefix=~/1/ngs-1.3.0/ngs-sdk`
+    ~/2/ncbi-vdb-2.8.0/configure --with-ngs-sdk-prefix=~/1/ngs-1.3.0/ngs-sdk
 
 or
 
