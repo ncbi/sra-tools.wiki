@@ -1,8 +1,10 @@
 Welcome to the **sra-tools** wiki!
 
 ## ATTENTION:
-On Friday, June 16, 2017, the National Library of Medicine experienced a hardware problem that resulted in the shutdown of the SRA's primary data center. Although the hardware problem was addressed within hours and most services were restored, a few servers continued to experience network issues until this morning, June 19th.
+sra-tools has transitioned to all HTTPS access as of October 7, 2016 with release 2.8.0. It is critically important that you update all of your binaries and your configuration files.
 
-Service was restored as of 9:20 AM EDT.
+This is in response to OMB memorandum M-15-13 issued on June 8, 2015, requiring all Federal HTTP servers to stop using (simple) HTTP and switch to HTTPS.
 
-If you experience any problems accessing the SRA, please write to us at sra@ncbi.nlm.nih.gov.
+Please update your software as soon possible to give some time to ensure continued operation.
+
+Proxy users take note - this complicates proxy usage somewhat. We will create a Wiki page dedicated to supported proxy configuration and firewall settings to help users during the conversion.
