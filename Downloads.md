@@ -19,7 +19,7 @@ Magic-BLAST is a tool for mapping large next-generation RNA or DNA sequencing ru
 Builds of Third Party Software Tools with SRA support ( NGS 2.9.0 release ):
 
 * [Genome Analysis Toolkit (GATK) version 3.6-6-ngs.1.3.0](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/GenomeAnalysisTK.jar) - including direct support of SRA
-* [HISAT2 version 2.0.6-ngs.1.3.0](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/hisat2-2.0.6-64-ngs.1.3.0.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture
+* [HISAT2 version 2.1.0-ngs.2.9.0](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/hisat2-2.1.0-64-ngs.2.9.0.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture
 
 ***
 ## Latest Source Code
