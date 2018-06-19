@@ -2,11 +2,11 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of February 23, 2018, version 2.9.0:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/sratoolkit.2.9.0-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/sratoolkit.2.9.0-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/sratoolkit.2.9.0-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/sratoolkit.2.9.0-win64.zip)
+Compiled binaries of June 19, 2018, version 2.9.1:
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.1/sratoolkit.2.9.1-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.1/sratoolkit.2.9.1-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.1/sratoolkit.2.9.1-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.1/sratoolkit.2.9.1-win64.zip)
 
 ***
 ## Magic-BLAST
@@ -24,11 +24,11 @@ Builds of Third Party Software Tools with SRA support ( NGS 2.9.0 release ):
 ***
 ## Latest Source Code
 
-* [NGS Software Development Kit](https://github.com/ncbi/ngs) – February 23, 2018, version 2.9.0 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – February 23, 2018, version 2.9.0 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – February 23, 2018, version 2.9.0 release
+* [NGS Software Development Kit](https://github.com/ncbi/ngs) – June 19, 2018, version 2.9.1 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – June 19, 2018, version 2.9.1 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – June 19, 2018, version 2.9.1 release
 
 
 ***
 ## File checksums
-You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.0/md5sum.txt) computed using _**md5sum -b**_
+You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.1/md5sum.txt) computed using _**md5sum -b**_
