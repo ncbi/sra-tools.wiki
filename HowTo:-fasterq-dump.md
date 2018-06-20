@@ -132,4 +132,6 @@ Here are some important differences to `fastq-dump`:
 4. `fasterq-dump` does not take multiple accessions, just one.
 
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
-   `fasterq-dump` version 2.9.0 processes always the whole accession, although it may support partial access in future versions.
+   `fasterq-dump` version 2.9.1 processes always the whole accession, although it may support partial access in future versions.
+
+6. `fasterq-dump.2.9.1` was released only on Linux platforms, and is intended primarily for use under larger installations. Our next release should be available for Windows and MacOS.
