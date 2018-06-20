@@ -9,8 +9,7 @@ If a minimal commandline is given:
 `$fasterq-dump SRR000001`
 
 The tool produces output files named 'SRR000001_1.fastq' and 'SRR000001_2.fastq' in the current directory. The tool will also create a directory named 'fast.tmp' in the current directory if it needs to ( no need for it in case of SRR000001 )
-and use it for temporary files. After the extraction is finished, this directory and its content will be deleted. This temporary directory will use approximately the size of the final output-file. If you do not have enough space in your
-current directory for the output-file and the temporary files, the tool will fail.
+and use it for temporary files. After the extraction is finished, this directory and its content will be deleted. **This temporary directory will use approximately the size of the final output-file.** If you do not have enough space in your current directory for the output-file and the temporary files, _the tool will fail_.
 
 The location _(output directory)_ of the output-files can be changed:
 
