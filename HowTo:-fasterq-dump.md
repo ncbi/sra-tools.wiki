@@ -41,7 +41,7 @@ on Mac:     `$/usr/sbin/sysctl -n hw.ncpu`
 The tool can create different formats:
 
 #### 1. FASTQ  split 3
-The spots are split into _( biological )_ reads, for each read - 4 lines of FASTQ are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. For runs having only 1 read, this read is written into the *.fastq file. Any unmated reads are placed in *_3.fastq.  
+The spots are split into _( biological )_ reads, for each read - 4 lines of FASTQ are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. For runs having only unmated reads, output is written into the *.fastq file. Any unmated reads are placed in *_3.fastq.  
 ```This is the default ( no option is necessary )```
 
 #### 2. FASTQ split spot  
