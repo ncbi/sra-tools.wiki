@@ -104,7 +104,7 @@ for a flat table like SRR000001 it looks like this:
     reads read     : 470,985
     reads written  : 470,985
 
-Because we have changed the defaults to be different and more meaningful than fastq-dump, here is a list of equivalent command-lines that produce the same ouput, but fasterq-dump will be faster.
+Because we have changed the defaults to be different and more meaningful than `fastq-dump`, here is a list of equivalent command-lines, but `fasterq-dump` will be faster.
 
     fastq-dump SRRXXXXXX --split-3 --skip-technical
     fasterq-dump SRRXXXXXX
@@ -118,7 +118,7 @@ Because we have changed the defaults to be different and more meaningful than fa
     fastq-dump SRRXXXXXX
     fasterq-dump SRRXXXXXX --concatenate-reads --include-technical
 
-Here are some important differences to fastq-dump:
+Here are some important differences to `fastq-dump`:
 
 1. The `-Z|--stdout` option does not work for split-3 and split-files.
    The tool will fall back to producing files in these cases.
@@ -132,4 +132,4 @@ Here are some important differences to fastq-dump:
 4. `fasterq-dump` does not take multiple accessions, just one.
 
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
-   `fasterq-dump` version 2.9.0 processes always the whole accession, although future versions may support partial access.
+   `fasterq-dump` version 2.9.0 processes always the whole accession, although it may support partial access in future versions.
