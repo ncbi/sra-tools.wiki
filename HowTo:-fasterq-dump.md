@@ -12,11 +12,11 @@ The tool produces output files named 'SRR000001_1.fastq' and 'SRR000001_2.fastq'
 and use it for temporary files. After the extraction is finished, this directory and its content will be deleted. This temporary directory will use approximately the size of the final output-file. If you do not have enough space in your
 current directory for the output-file and the temporary files, the tool will fail.
 
-The location and name of the output-file can be changed:
+The location _(output directory)_ of the output-file can be changed:
 
 `$fasterq-dump SRR000001 -O /mnt/big_hddq`
 
-If parts of the output-path do not exist, they will be created. If the output-file already exists, the tool will not overwrite it, but fail instead. If you want an already existing output-file to be overwritten, use the force option `-f`.
+If parts of the output-path do not exist, they will be created. If the output-files already exist, the tool will not overwrite them, but fail instead. If you want already existing output-files to be overwritten, use the force option `-f`.
 
 The location of the temporary directory can be changed too:
 
