@@ -12,7 +12,7 @@ The tool produces output files named 'SRR000001_1.fastq' and 'SRR000001_2.fastq'
 and use it for temporary files. After the extraction is finished, this directory and its content will be deleted. This temporary directory will use approximately the size of the final output-file. If you do not have enough space in your
 current directory for the output-file and the temporary files, the tool will fail.
 
-The location _(output directory)_ of the output-file can be changed:
+The location _(output directory)_ of the output-files can be changed:
 
 `$fasterq-dump SRR000001 -O /mnt/big_hddq`
 
@@ -121,16 +121,16 @@ Because we have changed the defaults to be different and more meaningful than fa
 
 Here are some important differences to fastq-dump:
 
-1. The -Z|--stdout option does not work for split-3 and split-files.
+1. The `-Z|--stdout` option does not work for split-3 and split-files.
    The tool will fall back to producing files in these cases.
    
-2. There is no --gzip|--bizp2 option, you have to compress your files
+2. There is no `--gzip|--bizp2` option, you have to compress your files
    explicitly after they have been written.
 
-3. There is no -A option for the accession, just specify the accession
+3. There is no `-A` option for the accession; just specify the accession
    or the absolute path directly.
 
-4. fasterq-dump does not take multiple accessions, just one.
+4. `fasterq-dump` does not take multiple accessions, just one.
 
-5. There is no -N|--minSpotId and no -X|--maxSpotId option.
-   fasterq-dump processes always the whole accession.
+5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
+   `fasterq-dump` version 2.9.0 processes always the whole accession, although future versions may support partial access.
