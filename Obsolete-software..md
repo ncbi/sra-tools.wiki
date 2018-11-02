@@ -33,8 +33,7 @@ The error actually tells you that you are using old, out-of-date and obsolete so
 > This is in response to OMB memorandum M-15-13 issued on June 8, 2015, requiring all Federal HTTP servers to stop using (simple) HTTP and switch to HTTPS.
 >
 > Please update your software as soon possible to give some time to ensure continued operation.
->
-> Proxy users take note - this complicates proxy usage somewhat. We will create a Wiki page dedicated to supported proxy configuration and firewall settings to help users during the conversion.
+
 The `406` in parenthesis is a response code from our HTTP server which may not be obvious to our users, but means
 > Not acceptable!
 
@@ -52,6 +51,7 @@ We've toyed with the idea for years, but there are a few characteristics of our 
 2. it's a major effort to build and test packages for all of the major distros in all of their myriad flavors
 3. asking the major distros to build the packages themselves is difficult because the SRA itself requires frequent code updates and unusually fresh software to guarantee access to all of its contents.
 4. by now our customers have grown accustomed to gzipped tar files _(or zip files on Windows)_ for better or for worse.
+
 Our tools are designed under the assumption that they will have to operate without a formal installation process and operate out of users' home directories, in many cases.
 
 So that's it - uninstall 2.3.5 and install the latest tools, add them to your `$PATH` as desired, and you should be good to go.
