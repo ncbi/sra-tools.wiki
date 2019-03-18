@@ -2,11 +2,11 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of March 6, 2019, version 2.9.4-2:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-2/sratoolkit.2.9.4-2-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-2/sratoolkit.2.9.4-2-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-2/sratoolkit.2.9.4-2-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-2/sratoolkit.2.9.4-2-win64.zip)
+Compiled binaries of March 18, 2019, version 2.9.6:
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-win64.zip)
 
 ***
 ## Magic-BLAST
@@ -16,19 +16,19 @@ Magic-BLAST is a tool for mapping large next-generation RNA or DNA sequencing ru
 ***
 ## Third Party Software
 
-Builds of Third Party Software Tools with SRA support ( NGS 2.9.4 release ):
+Builds of Third Party Software Tools with SRA support ( NGS 2.9.6 release ):
 
-* [Genome Analysis Toolkit (GATK) version 3.6-6-ngs.2.9.2](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-1/GenomeAnalysisTK.jar) - including direct support of SRA
-* [HISAT2 version 2.1.0-ngs.2.9.4](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-1/hisat2-2.1.0-64-ngs.2.9.4-1.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture
+* [Genome Analysis Toolkit (GATK) version 3.6-6-ngs.2.9.2](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/GenomeAnalysisTK.jar) - including direct support of SRA
+* [HISAT2 version 2.1.0-ngs.2.9.6](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/hisat2-2.1.0-64-ngs.2.9.6.zip) - graph-based alignment of next generation sequencing reads to a population of genomes with direct support of SRA, built for Linux 64 bit architecture
 
 ***
 ## Latest Source Code
 
-* [NGS Software Development Kit](https://github.com/ncbi/ngs) – January 31, 2019, version 2.9.4 release
-* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – March 4, 2019, version 2.9.4-1 release
-* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – March 6, 2019, version 2.9.5 release
+* [NGS Software Development Kit](https://github.com/ncbi/ngs) – March 18, 2019, version 2.9.6 release
+* [NCBI VDB Software Development Kit](https://github.com/ncbi/ncbi-vdb) – March 18, 2019, version 2.9.6 release
+* [NCBI SRA Toolkit](https://github.com/ncbi/sra-tools) – March 18, 2019, version 2.9.6 release
 
 
 ***
 ## File checksums
-You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.4-2/md5sum.txt) computed using _**md5sum -b**_
+You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/md5sum.txt) computed using _**md5sum -b**_
