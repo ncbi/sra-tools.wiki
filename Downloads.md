@@ -2,11 +2,11 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of March 18, 2019, version 2.9.6:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-centos_linux64.tar.gz)
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-ubuntu64.tar.gz)
-* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-mac64.tar.gz)
-* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/sratoolkit.2.9.6-win64.zip)
+Compiled binaries of May 7, 2019, version 2.9.6-1:
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6-1/sratoolkit.2.9.6-1-centos_linux64.tar.gz)
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6-1/sratoolkit.2.9.6-1-ubuntu64.tar.gz)
+* [MacOS 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6-1/sratoolkit.2.9.6-1-mac64.tar.gz)
+* [MS Windows 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6-1/sratoolkit.2.9.6-1-win64.zip)
 
 ***
 ## Magic-BLAST
@@ -31,4 +31,4 @@ Builds of Third Party Software Tools with SRA support ( NGS 2.9.6 release ):
 
 ***
 ## File checksums
-You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6/md5sum.txt) computed using _**md5sum -b**_
+You may validate downloaded files with [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.9.6-1/md5sum.txt) computed using _**md5sum -b**_
