@@ -27,9 +27,7 @@ When using `ascp` via `prefetch`, an example URL might be
 ## Ports
 All tools will utilize some combination of DNS servers for _NCBI_ and _NIH_. They will of course need UDP and TCP ports for **domain** _(53)_ to be open.
 
-The general rule for **SRA Toolkit** tools is that they will use the **https** _(443)_ port for TCP communications. One tool _(test-sra)_ will make use of the **http** _(80)_ port for testing, and one tool _(prefetch)_ can make use of the **ascp** tool, which has its own usage requirements. **ascp** uses UDP ports 33001-33009 for data transfer.
-
-During this period when we are still waiting for software in the field to be updated to https-compliant versions, our name server will be returning **http** URLs that will be refused by our servers, which helps us identify problems. For a short time, all **SRA Toolkit** tools may make use of both **https** and **http** for that reason.
+The general rule for **SRA Toolkit** tools is that they will use the **https** _(443)_ port for TCP communications. One tool _(test-sra)_ will make use of the **http** _(80)_ port for testing, and one tool _(prefetch)_ can make use of the **ascp** tool, which has its own usage requirements. **ascp** uses UDP ports 33001-33009 for data transfer and **ssh** ports for control. `prefetch` can operate with or without **acsp**.
 
 ## Subnets
 
