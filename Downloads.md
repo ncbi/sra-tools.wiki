@@ -2,7 +2,7 @@
 Below are the latest releases of various tools and release checksum file. 
 
 ## SRA Toolkit
-Compiled binaries of August 19, 2019, version 2.10.0:
+Compiled binaries/install scripts of August 19, 2019, version 2.10.0:
 * [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-centos_linux64.tar.gz)
 * [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-ubuntu64.tar.gz)
 * [Apt-get cloud-user download/install script](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/setup-apt.sh)
