@@ -3,8 +3,8 @@ Below are the latest releases of various tools and release checksum file.
 
 ## SRA Toolkit
 Compiled binaries/install scripts of August 19, 2019, version 2.10.0 _(Linux only)_:
-* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-centos_linux64.tar.gz) - non-sudo install
-* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-ubuntu64.tar.gz) - non-sudo install
+* [CentOS Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-centos_linux64.tar.gz) - non-sudo tar archive
+* [Ubuntu Linux 64 bit architecture](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/sratoolkit.2.10.0-ubuntu64.tar.gz) - non-sudo tar archive
 * [Cloud - apt-get install script](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/setup-apt.sh) - for Debian and Ubuntu - requires sudo permissions
 * [Cloud - yum install script](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/setup-yum.sh) - for CentOS - requires sudo permissions
 * [md5 checksums](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/2.10.0/md5sum.txt) 
