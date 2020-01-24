@@ -1,6 +1,18 @@
 Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
+2020-01-15
+1. Prefetch now accepts a JWT with acts both authorization and selection of data to download using the "--perm" command line argument
+2. Prefetch allows users to download original data files submitted to SRA along with SRA computed data files using "prefetch --type all"
+3. Prefetch retained the functionality to accept all style kart file, but it is now specified as a command line argument "--cart"
+4. Prefetch download has been limited to https and the eliminate-qua
+ls option has been temporarily disabled
+5. Added command line options for cloud configurations for vdb-config
+6. Random error at startup of fasterq-dump has been fixed
+7. "-Z" option is not accepted for fasterq-dump 
+8. A GUID is shown in vdb-config or created if not yet present
+
+
 2019-08-19  
 We have released 2.10.0 of `sra-tools` that operate natively within AWS and GCP cloud environments. Most of the functionality you are accustomed to has been preserved, although there are a few changes.
 
