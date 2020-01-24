@@ -1,7 +1,10 @@
 Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
-2020-01-15
+2020-01-15 2.10.2 Release
+
+**The 2.10.2 release allows for access of dbGaP controlled human data in AWS and GCP buckets if you have approval from dbGaP.**
+
 1. Prefetch now accepts a JWT with acts both authorization and selection of data to download using the "--perm" command line argument
 2. Prefetch allows users to download original data files submitted to SRA along with SRA computed data files using "prefetch --type all"
 3. Prefetch retained the functionality to accept all style kart file, but it is now specified as a command line argument "--cart"
