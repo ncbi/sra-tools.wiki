@@ -3,7 +3,9 @@ Welcome to the **sra-tools** wiki!
 ## ANNOUNCEMENTS:
 2020-01-15 2.10.2 Release
 
-**The 2.10.2 release allows for access of dbGaP controlled human data in AWS and GCP buckets if you have approval from dbGaP.**
+**The 2.10.2 release provides access to dbGaP controlled human data in AWS and GCP buckets if you have approval from dbGaP. Public SRA data has been available since the 2.10.0 release.**
+
+All of the archive's original submission format and SRA-formatted data can be accessed and computed on these clouds, eliminating the need to download from NCBI FTP as well as improving performance.
 
 1. Prefetch now accepts a JWT with acts both authorization and selection of data to download using the "--perm" command line argument
 2. Prefetch allows users to download original data files submitted to SRA along with SRA computed data files using "prefetch --type all"
