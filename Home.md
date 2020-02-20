@@ -1,6 +1,10 @@
 Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
+2020-02-18
+The 2.10.3 releases fixed a problem resulting in a segmentation fault in the following tools:
+sraxf, fasterq-dump, fastq-dump, sam-dump
+
 2020-01-15 2.10.2 Release
 
 **The 2.10.2 release provides access to dbGaP controlled human data in AWS and GCP buckets if you have approval from dbGaP. Public SRA data has been available since the 2.10.0 release.**
