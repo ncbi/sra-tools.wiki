@@ -1,6 +1,10 @@
 Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
+
+February 26, 2020
+The 2.10.4 fixed errors when using ngc file for downloading dbGaP data.
+
 2020-02-18
 The 2.10.3 releases fixed a problem resulting in a segmentation fault in the following tools:
 sraxf, fasterq-dump, fastq-dump, sam-dump
