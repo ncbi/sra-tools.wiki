@@ -1,17 +1,18 @@
 Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
-April 1, 2020
-The 2.10.5 release includes:
+2020-04-02 2.10.5 Release:
 build, sratools: fixed a potential build problem in libutf8proc
 ncbi-vdb, ngs, ngs-tools, sra-tools: all Linux builds now use g++ 7.3 (C++11 ABI)
 prefetch: improvements were made to work in environments with bad network connections
 prefetch, sratools: fixed the names of the --min-size and --max-size command line arguments when running prefetch
 
-February 26, 2020
+2020-02-26 2.10.4 Release
+
 The 2.10.4 fixed errors when using ngc file for downloading dbGaP data.
 
 2020-02-18
+
 The 2.10.3 releases fixed a problem resulting in a segmentation fault in the following tools:
 sraxf, fasterq-dump, fastq-dump, sam-dump
 
