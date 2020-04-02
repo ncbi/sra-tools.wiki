@@ -2,6 +2,7 @@ Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
 2020-04-02 2.10.5 Release:
+
 build, sratools: fixed a potential build problem in libutf8proc
 ncbi-vdb, ngs, ngs-tools, sra-tools: all Linux builds now use g++ 7.3 (C++11 ABI)
 prefetch: improvements were made to work in environments with bad network connections
