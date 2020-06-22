@@ -16,13 +16,14 @@ When using `ascp` via `prefetch`, an example URL might be
 4. ns.nih.gov
 5. ns3.nih.gov
 6. www.ncbi.nlm.nih.gov
-7. sra-download.ncbi.nlm.nih.gov
-8. gap-download.ncbi.nlm.nih.gov
-9. gap-download.be-md.ncbi.nlm.nih.gov
-10. gap-download.st-va.ncbi.nlm.nih.gov
-11. ftp-trace.ncbi.nlm.nih.gov
-12. trace.ncbi.nlm.nih.gov
-13. eutils.ncbi.nlm.nih.gov
+7. locate.ncbi.nlm.nih.gov
+8. sra-download.ncbi.nlm.nih.gov
+9. gap-download.ncbi.nlm.nih.gov
+10. gap-download.be-md.ncbi.nlm.nih.gov
+11. gap-download.st-va.ncbi.nlm.nih.gov
+12. ftp-trace.ncbi.nlm.nih.gov
+13. trace.ncbi.nlm.nih.gov
+14. eutils.ncbi.nlm.nih.gov
 
 ## Ports
 All tools will utilize some combination of DNS servers for _NCBI_ and _NIH_. They will of course need UDP and TCP ports for **domain** _(53)_ to be open.
@@ -42,6 +43,9 @@ Here are current resolutions:
 
 ### www.ncbi.nlm.nih.gov
 * 130.14.29.110
+
+### locate.ncbi.nlm.nih.gov
+* 130.14.29.113
 
 ### sra-download.ncbi.nlm.nih.gov
 * 130.14.250.24
