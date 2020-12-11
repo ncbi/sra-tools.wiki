@@ -10,16 +10,16 @@ That depends on the configuration of the toolkit. There are 3 options:
 3. user-defined location
 
 You can select between options 1 and 2 with the 'vdb-config' - tool:
-* $vdb-config --prefetch-to-cwd
-* $vdb-config --prefetch-to-user-repo
+* `$vdb-config --prefetch-to-cwd`
+* `$vdb-config --prefetch-to-user-repo`
 
 An alternative way is to use the interactive mode of the 'vdb-config' - tool
-* $vdb-config -i
+* `$vdb-config -i`
 
 This will show a screen where you can make your selection on the 'TOOLS'-page.
 
 The 3rd option is applied directly to the 'prefetch' - tool itself:
-* $prefetch SRA000001 -O /path/to/be/used
+* `$prefetch SRA000001 -O /path/to/be/used`
 
 ## Check the maximum-size limit of the 'prefetch' tool
 
@@ -30,5 +30,38 @@ The limit has to be specified in kilobytes.
 
 ## Extract fastq-file(s) from the SRA - accession
 
-Before you perform the extraction, you should make a quick estimation about the hard-drive space required. The final fastq-files will be approximately 7 times the size of the accession. Fasterq-dump needs temporary space ( scratch space ) during the conversion of about 1.5 times the amount of the fastq-files. Overall the space you need during the conversion is approximately 17 times the size of the accession. You can check how much space you have by running '$df -h .'. Under the 4th column ( 'Avail" ), you see the amount of space you have available. Please take into account that here might be quotas set by your administrator, which are not always visible.
+Before you perform the extraction, you should make a quick estimation about the hard-drive space required. The final fastq-files will be approximately 7 times the size of the accession. Fasterq-dump needs temporary space ( scratch space ) during the conversion of about 1.5 times the amount of the fastq-files. Overall the space you need during the conversion is approximately 17 times the size of the accession. You can check how much space you have by running `$df -h .`. Under the 4th column ( 'Avail" ), you see the amount of space you have available. Please take into account that here might be quotas set by your administrator, which are not always visible.
+
+The simplest way to run fasterq-dump is:
+* `$fasterq-dump ./SRR000001`
+
+This assumes that you have previously 'prefetched' the accession into the current working directory. Notice that you have to specify a path to the directory containing the downloaded files. If you would specify just the accession like this: `$fasterq-dump SRR000001`, the tool will try to access the accession over the network - completely ignoring the already downloaded files. This will be much slower, and might eventually fail due to network timeouts. The tool will use the current directory as scratch-space. It will put the output-files into the current working directory. When finished to tool will delete all temporary files it created. You have now 3 files in your working directory:
+* SRR000001.fastq
+* SRR000001_1.fastq
+* SRR000001_2.fastq
+
+Fasterq-dump performed a 'split-3' operation by default. Fasterq-dump is not identical to the former fastq-dump regarding the commandline-options. Here is a short comparison between fastq-dump and fasterq-dump:
+
+**split-3**
+* `$fastq-dump SRR000001 --split-3 --skip-technical`
+* `$fasterq-dump SRR000001`
+
+**split-spot**
+* `$fastq-dump SRR000001 --split-spot --skip-technical`
+* `$fasterq-dump SRR000001 --split-spot`
+
+**split-files**
+* `$fastq-dump SRR000001 --split-files --skip-technical`
+* `$fasterq-dump SRR000001 --split-files`
+
+**concatenated**
+* `$fastq-dump SRR000001`
+* `$fasterq-dump SRR000001 --concatenate-reads --include-technical`
+
+Here are more important differences to fastq-dump:
+* The -Z|--stdout option does not work for split-3 and split-files. The tool will fall back to producing files in these cases.
+* There is no --gzip|--bizp2 option. You have to compress your files explicitly after they have been written.
+* There is no -A option for the accession, just specify the accession or a path directly. The tool will extract the name from them.
+* Fasterq-dump does not take multiple accessions, just one.
+* There is no -N|--minSpotId and no -X|--maxSpotId option. The tool processes always the whole accession.
 
