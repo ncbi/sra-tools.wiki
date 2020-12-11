@@ -1,0 +1,5 @@
+# How to use prefetch and fasterq-dump to extract FASTQ-files from SRA-accessions
+
+The combination of 'prefetch' + 'fasterq-dump' is the fastest way to extract FASTQ-files from SRA-accessions. The 'prefetch' tool downloads all necessary files to your computer. The prefetch-tool can be invoked multiple times if a download did not succeed. It will not start from the beginning every time, it will pick up from where the last invocation failed. You can optionally test the downloaded data with the 'vdb-validate' - tool. After the download succeeded there is no need for network-connectivity any more. You can move the folder created by 'prefetch' to a different location to perform the conversion to the fastq-format somewhere else ( for instance to a compute-cluster without internet access ).
+
+To be continued...
