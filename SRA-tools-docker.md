@@ -24,7 +24,7 @@ spots read      : 14,965,183
 reads read      : 14,965,183
 reads written   : 14,965,183
 ```
-Please note:
+Please note these suggested options included in the examples:
 * creating a host volume to write to: `-v $PWD:/output:rw`
 * setting the container working directory to the host volume: `-w /output`
 
