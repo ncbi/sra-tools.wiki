@@ -8,7 +8,7 @@ For **dbGaP** users, if you are accessing the data from the **same cloud** that 
 
 ## Using the `sratools` driver tool
 
-The `sratools` driver tool is designed to work transparently. So if you wished to run `fastq-dump`, you would still type `fastq-dump`, but you would actually get `sratools` running as `fastq-dump`. After `sratools` examines command line, it runs the original `fastq-dump` with the information it will need to accomplish its tasks.
+The `sratools` driver tool is designed to work transparently. So if you wished to run `fastq-dump`, you would still type `fastq-dump`, but you would actually get `sratools` running as `fastq-dump`. After `sratools` examines the command line, it runs the original `fastq-dump` with the information it will need to accomplish its tasks.
 
 ### Supported cloud platforms
 
@@ -26,7 +26,7 @@ There are some new command line options that all tools get and that are handled 
 * `--location <string>` Needed in order to access data that is stored in a different cloud or region, e.g. '`s3.us-east-1`', '`gs.us`'. This is a hint. If the data doesn't exist at the requested location, you will get a location at which the data does exist. **NB. Accessing data in a different cloud/region may incur additional costs to you.**
 * `--cart <file>` Needed in order to use a cart file you may have downloaded from dbGaP.
 
-Additionally, `sratools` can handle multiple accessions at once, even if the underlying tool does not. `sratools` will make it work.
+Additionally, sratools can handle multiple accessions at once; even if the underlying tool does not support it, sratools will enable it work.
 
 ### Parameter transformations
 
