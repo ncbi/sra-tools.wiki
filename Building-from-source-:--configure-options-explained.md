@@ -8,7 +8,9 @@ Here we will try to explain them.
 # Build output
 By default build output / build results of `ngs`/`ncbi-vdb`/`sra-tools` is created in `~/ncbi-outdir/`.
 
-You can change it by using `--build-prefix`, but then - you should tell `sra-tools` where to find build results of `ncbi-vdb`.
+Another possibility is to specify `--relative-build-out-dir` option - then build results will be created in `OUTDIR` directory located next to sources.
+
+You set a custom build directory by using `--build-prefix`, but then - you should tell `sra-tools` where to find build results of `ncbi-vdb`.
 # Defaults: Standard / default / recommended location of source files
 Default recommended locations of source files of `ngs`/`ncbi-vdb`/`sra-tools` is:
 
