@@ -2,6 +2,8 @@
 
 The NCBI SRA Toolkit is now maintaining [a Docker image](https://hub.docker.com/r/ncbi/sra-tools)
 **ncbi/sra-tools**
+### When deploying image in a container VM please use the following path for the Docker Hub registry:
+registry.hub.docker.com/ncbi/sra-tools
 
 ### Example usage:
 
