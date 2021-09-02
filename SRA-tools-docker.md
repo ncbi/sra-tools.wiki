@@ -2,8 +2,60 @@
 
 The NCBI SRA Toolkit is now maintaining [a Docker image](https://hub.docker.com/r/ncbi/sra-tools)
 **ncbi/sra-tools**
-### When deploying image in a container VM please use the following path for the Docker Hub registry:
-registry.hub.docker.com/ncbi/sra-tools
+
+### Note: registry URL
+
+When deploying the image in a container VM, please use the following path for 
+the Docker Hub registry: registry.hub.docker.com/ncbi/sra-tools
+
+
+### User settings and changing the `HOME` environment variable
+
+The toolkit expects to find the preconfigured settings file in
+`${HOME}/.ncbi/user-settings.mkfg`. During `docker build`, the preconfigured
+settings file is put in `/root/.ncbi/user-settings.mkfg`. If you change (or your
+workflow engine changes) the `HOME` environment variable, you should move or
+copy `/root/.ncbi/user-settings.mkfg` to `${HOME}/.ncbi/user-settings.mkfg`.
+**Otherwise, you will get a message saying that the toolkit requires
+configuration.**
+
+For example:
+```
+% mkdir $HOME/.ncbi
+% docker run -t --rm -v ${HOME}:${HOME}:rw -w ${HOME} --env HOME ncbi/sra-tools cp /root/.ncbi/user-settings.mkfg .ncbi
+```
+
+And you can verify the path for the configuration file with
+`vdb-config -o n NCBI_SETTINGS`, e.g.
+```
+% docker run -t --rm -v ${HOME}:${HOME}:rw -w ${HOME} --env HOME ncbi/sra-tools vdb-config -o n NCBI_SETTINGS
+NCBI_SETTINGS = "/home/user/.ncbi/user-settings.mkfg"
+```
+
+### Running multiple related jobs
+
+When running multiple related jobs on clusters, you can (and probably
+should) point every instance to the same configuration file (e.g. use a common
+`HOME`). Additionally, you can (and probably should) create a common repository
+for SRA data and reference files. For example:
+```
+% mkdir /mnt/bigdisk/sra-data-repo
+% mkdir /mnt/bigdisk/sratools-home/.ncbi
+% HOME=/mnt/bigdisk/sratools-home docker run -t --rm -v /mnt/bigdisk/sra-data-repo:/repo:rw -v ${HOME}:${HOME}:rw -w ${HOME} --env HOME ncbi/sra-tools
+# cp /root/.ncbi/user-settings.mkfg .ncbi
+# vdb-config --set /repository/user/main/public/root="/repo"
+# prefetch ERR036591
+... snip ...
+ # ls -l /repo/sra
+total 2165156
+-rw-r--r--    1 root     root     1807665268 Sep  2 15:28 ERR036591.sra
+-rw-r--r--    1 root     root      17284537 Sep  2 15:28 ERR036591.sra.vdbcache
+```
+After `prefetch`-ing all the data, you can run all the processing jobs as:
+```
+% HOME=/mnt/bigdisk/sratools-home docker run -t --rm -v /mnt/bigdisk/sra-data-repo:/repo:r -v ${HOME}:${HOME}:rw -w ${HOME} --env HOME ncbi/sra-tools
+# fastq-dump ERR036591
+```
 
 ### Example usage:
 
