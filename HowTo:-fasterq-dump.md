@@ -11,7 +11,7 @@ If a minimal commandline is given:
 
 `$fasterq-dump SRR000001`
 
-The tool produces output files named 'SRR000001.faster', 'SRR000001_1.fastq' and 'SRR000001_2.fastq' in the current directory.
+The tool produces output files named 'SRR000001.fastq', 'SRR000001_1.fastq' and 'SRR000001_2.fastq' in the current directory.
 The tool will also create a directory named 'fasterq.tmp.host.procid' in the current directory.
 The host- and procid-parts will be replaced by the hostname of the computer you are using and the process-id.
 After the extraction is finished, this directory and its content will be deleted.
