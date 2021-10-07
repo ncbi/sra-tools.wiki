@@ -4,6 +4,8 @@
 
 The fasterq-dump tool uses temporary files and multi-threading to speed up the extraction of FASTQ from SRA-accessions.
 
+[[/images/basic_function.png]]
+
 If a minimal commandline is given:
 
 `$fasterq-dump SRR000001`
