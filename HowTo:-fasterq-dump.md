@@ -135,3 +135,5 @@ Here are some important differences to `fastq-dump`:
    `fasterq-dump` version 2.9.1 processes always the whole accession, although it may support partial access in future versions.
 
 6. `fasterq-dump` is available for all 3 platforms : Linux, MacOS, and Windows.
+
+[[/images/test.png]]
