@@ -18,6 +18,10 @@ After the extraction is finished, this directory and its content will be deleted
 **This temporary directory will use approximately up to 10 times the size of the final output-file.**
 If you do not have enough space in your current directory for the output-file and the temporary files, _the tool will fail_.
 
+Fasterq-dump can operate in different modes:
+
+[[/images/fastq_modes.png]]
+
 The location _(output directory)_ of the output-files can be changed:
 
 `$fasterq-dump SRR000001 -O /mnt/big_hddq`
