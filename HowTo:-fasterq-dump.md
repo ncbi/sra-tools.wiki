@@ -22,6 +22,10 @@ Fasterq-dump can operate in different modes:
 
 [[/images/fastq_modes.png]]
 
+and
+
+[[/images/fasta_modes.png]]
+
 The location _(output directory)_ of the output-files can be changed:
 
 `$fasterq-dump SRR000001 -O /mnt/big_hddq`
