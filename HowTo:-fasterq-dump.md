@@ -24,7 +24,7 @@ Fasterq-dump can operate in different modes:
 
 and
 
-[[/images/fasta_modes.png]]
+[[/images/fasta-modes.png]]
 
 The location _(output directory)_ of the output-files can be changed:
 
