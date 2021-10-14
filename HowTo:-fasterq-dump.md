@@ -20,7 +20,7 @@ If you do not have enough space in your current directory for the output-file an
 
 Fasterq-dump can operate in different modes:
 
-[[/images/fastq_modes.png]]
+[[/images/fastq-modes.png]]
 
 and
 
