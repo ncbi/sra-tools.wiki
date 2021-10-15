@@ -63,6 +63,8 @@ The spots are split into _( biological )_ reads, for each read - 4 lines of FAST
 #### 2. FASTQ split spot  
 The spots are split into reads, for each read 4 lines of FASTQ are written into one output-file  
 `--split-spot ( -s )`
+[[/images/split-spot-mode.png]]
+[[/images/split-spot-tech-mode.png]]
 
 #### 3. FASTQ split file  
 The spots are split into reads, for each read 4 lines of FASTQ are written, each n-th read into a different file  
