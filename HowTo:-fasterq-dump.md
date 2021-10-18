@@ -69,6 +69,8 @@ The spots are split into reads, for each read 4 lines of FASTQ are written into 
 #### 3. FASTQ split file  
 The spots are split into reads, for each read 4 lines of FASTQ are written, each n-th read into a different file  
 `--split-file ( -S )`
+[[/images/split-files-mode.png]]
+[[/images/split-files-tech-mode.png]]
 
 #### 4. FASTQ concatenated
 The spots are not split, for each spot 4 lines of FASTQ are written into one output-file.
