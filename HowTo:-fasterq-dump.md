@@ -75,6 +75,8 @@ The spots are split into reads, for each read 4 lines of FASTQ are written, each
 #### 4. FASTQ concatenated
 The spots are not split, for each spot 4 lines of FASTQ are written into one output-file.
 `--concatenate-reads`
+[[/images/concat-mode.png]]
+[[/images/concat-tech-mode.png]]
 
 It is possible that you exhaust the space at your filesystem while converting large accessions. This can happen with this tool more often because it uses additional scratch-space to increase speed. It is a good idea to perform some simple checks before you perform the conversion. First you should know how big an accession is. Let us use the accession SRR341578 as an example:
 
