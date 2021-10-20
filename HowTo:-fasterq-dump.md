@@ -42,41 +42,49 @@ It is helpful for the speed-up, if the output-path and the scratch-path are on d
 
 Another factor is the number of threads. If no option is given (as above) the tool uses 6 threads for its work. If you have more CPU cores it might help to increase this number. The option to do this is `-e`, for instance `-e 8` increases the thread-count to 8. However even if you have a computer with much more CPU cores, increasing the thread count can lead to diminishing returns, because you exhaust the I/O - bandwidth. You can test your speed by measuring how long it takes to convert a smaller accession, like this:
 
-`$time fasterq-dump  SRR000001 -t /dev/shm`  
-`$time fasterq-dump  SRR000001 -t /dev/shm -e 8`  
-`$time fasterq-dump  SRR0000018 -t /dev/shm -e 10`  
+`$time fasterq-dump  SRR000001 -t /dev/shm`
+`$time fasterq-dump  SRR000001 -t /dev/shm -e 8`
+`$time fasterq-dump  SRR0000018 -t /dev/shm -e 10`
 
 Don't forget to repeat the commands at least 2 times, to exclude other influences like caching or network load.
 
 To detect how many cpu-cores your machine has:
 
-on Linux:   `$nproc --all`  
+on Linux:   `$nproc --all`
 on Mac:     `$/usr/sbin/sysctl -n hw.ncpu`
 
 The tool can create different formats:
 
-#### 1. FASTQ  split 3
-The spots are split into _( biological )_ reads, for each read - 4 lines of FASTQ are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. Unmated reads are placed in *.fastq. If the accession has no spots with one single read, the *.fastq-file will not be created.  
+#### 1. FASTQ/FASTA  split 3
+The spots are split into _( biological )_ reads, for each read : 4 lines of FASTQ or 2 lines of FASTA  are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. Unmated reads are placed in *.fastq. If the accession has no spots with one single read, the *.fastq-file will not be created.
+
 ```This is the default ( no option is necessary )```
 [[/images/split3-mode.png]]
 
-#### 2. FASTQ split spot  
-The spots are split into reads, for each read 4 lines of FASTQ are written into one output-file  
+#### 2. FASTQ/FASTA split spot  
+The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
+
 `--split-spot ( -s )`
 [[/images/split-spot-mode.png]]
 [[/images/split-spot-tech-mode.png]]
 
-#### 3. FASTQ split file  
-The spots are split into reads, for each read 4 lines of FASTQ are written, each n-th read into a different file  
+#### 3. FASTQ/FASTA split file  
+The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written, each n-th read into a different file.
+
 `--split-file ( -S )`
 [[/images/split-files-mode.png]]
 [[/images/split-files-tech-mode.png]]
 
-#### 4. FASTQ concatenated
-The spots are not split, for each spot 4 lines of FASTQ are written into one output-file.
+#### 4. FASTQ/FASTA concatenated
+The spots are not split, for each spot : 4 lines of FASTQ or 2 lines of FASTA are written into one output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
+
 `--concatenate-reads`
 [[/images/concat-mode.png]]
 [[/images/concat-tech-mode.png]]
+
+#### 5. FASTA unsorted
+The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'. This mode is indentical to the split-spot-mode, with the only difference beeing that the original order of the spots and reads is not preserved. The reason for this is the fact that this mode is faster then the split-spot-mode, and no temporary files are used.
+`--fasta-unsorted`
 
 It is possible that you exhaust the space at your filesystem while converting large accessions. This can happen with this tool more often because it uses additional scratch-space to increase speed. It is a good idea to perform some simple checks before you perform the conversion. First you should know how big an accession is. Let us use the accession SRR341578 as an example:
 
