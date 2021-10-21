@@ -88,7 +88,7 @@ The spots are split into reads, for each read : 2 lines of FASTA are written int
 
 `--fasta-unsorted`
 
-
+***
 
 It is possible that you exhaust the space at your filesystem while converting large accessions. This can happen with this tool more often because it uses additional scratch-space to increase speed. It is a good idea to perform some simple checks before you perform the conversion. First you should know how big an accession is. Let us use the accession SRR341578 as an example:
 
