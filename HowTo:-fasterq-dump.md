@@ -51,6 +51,7 @@ Don't forget to repeat the commands at least 2 times, to exclude other influence
 To detect how many cpu-cores your machine has:
 
 on Linux:   `$nproc --all`
+
 on Mac:     `$/usr/sbin/sysctl -n hw.ncpu`
 
 The tool can create different formats:
@@ -83,8 +84,11 @@ The spots are not split, for each spot : 4 lines of FASTQ or 2 lines of FASTA ar
 [[/images/concat-tech-mode.png]]
 
 #### 5. FASTA unsorted
-The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'. This mode is indentical to the split-spot-mode, with the only difference beeing that the original order of the spots and reads is not preserved. The reason for this is the fact that this mode is faster then the split-spot-mode, and no temporary files are used.
+The spots are split into reads, for each read : 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'. This mode is indentical to the split-spot-mode, with the only difference beeing that the original order of the spots and reads is not preserved and it being exlusivly for FASTA. The reason for the existence of this mode is the fact that this mode is faster then the split-spot-mode, and does not use temporary files.
+
 `--fasta-unsorted`
+
+
 
 It is possible that you exhaust the space at your filesystem while converting large accessions. This can happen with this tool more often because it uses additional scratch-space to increase speed. It is a good idea to perform some simple checks before you perform the conversion. First you should know how big an accession is. Let us use the accession SRR341578 as an example:
 
