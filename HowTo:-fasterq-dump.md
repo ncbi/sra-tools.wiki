@@ -6,11 +6,11 @@ It is a commandline-tool that is available for Linux, macOS, and Windows.
 
 It is a part of the SRA-toolkit.
 
-	https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
+	[https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit]
 
-	https://github.com/ncbi/sra-tools/wiki/02.-Installing-SRA-Toolkit
+	[https://github.com/ncbi/sra-tools/wiki/02.-Installing-SRA-Toolkit]
 
-	https://github.com/ncbi/sra-tools/wiki/03.-Quick-Toolkit-Configuration
+	[https://github.com/ncbi/sra-tools/wiki/03.-Quick-Toolkit-Configuration]
 	
 Fasterq-dump is the successor to the older fastq-dump tool, but faster.
 However: it is not a drop-in replacement, options and defaults are different.
@@ -213,4 +213,3 @@ Here are some important differences to `fastq-dump`:
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
    `fasterq-dump` version 2.9.1 processes always the whole accession, although it may support partial access in future versions.
 
-6. `fasterq-dump` is available for all 3 platforms : Linux, MacOS, and Windows.
