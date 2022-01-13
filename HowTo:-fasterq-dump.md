@@ -94,7 +94,9 @@ Another factor is the number of threads. If no option is given (as above) the to
 You can test your speed by measuring how long it takes to convert a smaller accession, like this:
 
 `$time fasterq-dump  data/SRR000001 -t /dev/shm`
+
 `$time fasterq-dump  data/SRR000001 -t /dev/shm -e 8`
+
 `$time fasterq-dump  data/SRR000001 -t /dev/shm -e 10`
 
 Don't forget to repeat the commands at least 2 times, to exclude other influences like caching or network load.
