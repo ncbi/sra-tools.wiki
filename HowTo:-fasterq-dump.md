@@ -110,14 +110,14 @@ The tool can create different formats:
 #### 1. FASTQ/FASTA  split 3
 The spots are split into _( biological )_ reads, for each read : 4 lines of FASTQ or 2 lines of FASTA  are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. Unmated reads are placed in *.fastq. If the accession has no spots with one single read, the *.fastq-file will not be created.
 
-`example: $fasterq-dump SRR000001`
+	`example: $fasterq-dump SRR000001`
 
 [[/images/split3-mode.png]]
 
 #### 2. FASTQ/FASTA split spot  
 The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
 
-`example: $fasterq-dump SRR000001 --split-spot`
+	`example: $fasterq-dump SRR000001 --split-spot`
 
 [[/images/split-spot-mode.png]]
 [[/images/split-spot-tech-mode.png]]
@@ -125,21 +125,22 @@ The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of F
 #### 3. FASTQ/FASTA split file  
 The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written, each n-th read into a different file.
 
-`--split-file ( -S )`
+	`example: $fasterq-dump SRR000001 --split-file`
 [[/images/split-files-mode.png]]
 [[/images/split-files-tech-mode.png]]
 
 #### 4. FASTQ/FASTA concatenated
-The spots are not split, for each spot : 4 lines of FASTQ or 2 lines of FASTA are written into one output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
+The spots are not split : 4 lines of FASTQ or 2 lines of FASTA are written into one output-file for each spot. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
 
-`--concatenate-reads`
+	`example: $fasterq-dump SRR000001 --concatenate-reads`
+
 [[/images/concat-mode.png]]
 [[/images/concat-tech-mode.png]]
 
 #### 5. FASTA unsorted
 The spots are split into reads, for each read : 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'. This mode is indentical to the split-spot-mode, with the only difference beeing that the original order of the spots and reads is not preserved and it being exlusivly for FASTA. The reason for the existence of this mode is the fact that this mode is faster then the split-spot-mode, and does not use temporary files.
 
-`--fasta-unsorted`
+	`example: $fasterq-dump SRR000001 --fasta-unsorted`
 
 ***
 
@@ -167,6 +168,26 @@ If you want to use for instance a virtual 'RAM-drive' as scratch-space:
 
 If you have enough space there, run the tool:
 `$fasterq-dump SRR341578 -t /dev/shm`
+
+From version 2.11.4 on fasterq-dump checks if enough space is available for the output-file and the temporary files.
+This size-check is enabled by default, but can be explicitly turned off.
+
+`example: $fasterq-dump SRR000001 --size-check off`
+
+It is also possible to only perform the size-check, without the tool doing any conversion-work.
+
+`example: $fasterq-dump SRR000001 --size-check only`
+
+However the tool can not always detect the available space, especially if quotas are set.
+Because of that it is possible to manually specify the amount available.
+
+`example: $fasterq-dump SRR000001 --disk-limit 100GB`
+
+In case the temporary files and the output are on different filesystems, it is possible to specify the available disk-space
+separately for the temporary files and the output-file(s).
+
+`example: $fasterq-dump SRR000001 -t /dev/shm --disk-limit-tmp 8GB --disk-limit 100GB`
+
 
 In order to give you some information about the progress of the conversion there is a progress-bar that can be activated.
 
