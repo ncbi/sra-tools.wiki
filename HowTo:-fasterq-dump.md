@@ -188,6 +188,7 @@ separately for the temporary files and the output-file(s).
 
 `example: $fasterq-dump SRR000001 -t /dev/shm --disk-limit-tmp 8GB --disk-limit 100GB`
 
+***
 
 In order to give you some information about the progress of the conversion there is a progress-bar that can be activated.
 
@@ -211,6 +212,7 @@ for a flat table like SRR000001 it looks like this:
     spots read     : 470,985
     reads read     : 470,985
     reads written  : 470,985
+
 
 Because we have changed the defaults to be different and more meaningful than `fastq-dump`, here is a list of equivalent command-lines, but `fasterq-dump` will be faster.
 
