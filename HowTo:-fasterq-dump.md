@@ -4,7 +4,7 @@
 The fasterq-dump tool extracts data in FASTQ- or FASTA-format from SRA-accessions.
 It is a commandline-tool that is available for Linux, macOS, and Windows.
 
-It is a part of the SRA-toolkit.
+It is a part of the SRA-toolkit:
 
 [[01.-Downloading-SRA-Toolkit]]
 
@@ -21,27 +21,27 @@ The tool has one mandatory argument: the accession.
 
 An accession can be specified in 2 different ways:
 
-	(1) bare accession like : $fasterq-dump SRR000001
+	(1) bare accession: $fasterq-dump SRR000001
 	
 	or
 	
-	(2) a file-system path : $fasterq-dump ~/data/SRR000001
+	(2) a file-system path: $fasterq-dump ~/data/SRR000001
 
-In case of a bare accession, a working internet connection is needed.
+For a bare accession, a working internet connection is needed.
 
-In case of a file-system path, the path can be absolute or relative.
+For a file-system path, the path can be absolute or relative.
 
 	absolute:	$fasterq-dump /home/user/data/SRR000001
 	relative:	$fasterq-dump ./SRR000001
 	
 An accession is not a file, it is a container of files.
-In some cases this container has only one file, in other cases many files.
-Because of that, it is best practice to always specify a directory.
+Depending in the data submitted to NCBI, the container will have just one file or many files.
+Because of that, best practice is to always specify a directory.
 
-	good:	$fasterq-dump /home/user/data/SRR000001
-	bad:	$fasterq-dump /home/user/data/SRR000001/SRR000001.sra
+	example:	$fasterq-dump /home/user/data/SRR000001
+	incorrect:	$fasterq-dump /home/user/data/SRR000001/SRR000001.sra
 	
-The bad case may work for some accessions and fail for others.
+The incorrect example may work for some accessions and fail for others.
 
 For best performance it is recommended to use 'prefetch' to download the accession:
 	https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump
@@ -62,6 +62,10 @@ The host- and procid-parts will be replaced by the hostname of the computer you 
 After the extraction is finished, this directory and its content will be deleted.
 **This temporary directory will use approximately up to 10 times the size of the final output-file.**
 If you do not have enough space in your current directory for the output-file and the temporary files, _the tool will fail_.
+However it will not always require 10 times the size of the final output-file, this is the worst case.
+How much space will be required depends on the requested mode.
+Also more temporary space is required if you request a bare assession instead of a local copy of the accession.
+In the 'fasta-unsorted'-mode there is no temporary space required, if you use a local copy of the accession.
 
 Fasterq-dump can operate in different modes:
 
@@ -75,7 +79,7 @@ The location _(output directory)_ of the output-files can be changed:
 
 `$fasterq-dump SRR000001 -O /mnt/big_hddq`
 
-If parts of the output-path do not exist, they will be created. If the output-files already exist, the tool will not overwrite them, but fail instead. If you want already existing output-files to be overwritten, use the force option `-f`.
+If parts of the output-path do not exist, it will be created. If the output-files already exist, the tool will not overwrite them, but fail instead. If you want already existing output-files to be overwritten, use the force option `-f`.
 
 The location of the temporary directory can be changed too:
 
@@ -85,11 +89,13 @@ Now the temporary files will be created in the '/tmp/scratch' directory. These t
 
 It is helpful for the speed-up, if the output-path and the scratch-path are on different file-systems. For instance it is a good idea to point the temporary directory to a SSD if available or a RAM-disk like `/dev/shm` if enough RAM is available.
 
-Another factor is the number of threads. If no option is given (as above) the tool uses 6 threads for its work. If you have more CPU cores it might help to increase this number. The option to do this is `-e`, for instance `-e 8` increases the thread-count to 8. However even if you have a computer with much more CPU cores, increasing the thread count can lead to diminishing returns, because you exhaust the I/O - bandwidth. You can test your speed by measuring how long it takes to convert a smaller accession, like this:
+Another factor is the number of threads. If no option is given (as above) the tool uses 6 threads for its work. If you have more CPU cores it might help to increase this number. The option to do this is `-e`, for instance `-e 8` increases the thread-count to 8. However even if you have a computer with much more CPU cores, increasing the thread count can lead to diminishing returns, because you exhaust I/O - bandwidth. If you specify a bare accession, there might be no gain in speed.
 
-`$time fasterq-dump  SRR000001 -t /dev/shm`
-`$time fasterq-dump  SRR000001 -t /dev/shm -e 8`
-`$time fasterq-dump  SRR0000018 -t /dev/shm -e 10`
+You can test your speed by measuring how long it takes to convert a smaller accession, like this:
+
+`$time fasterq-dump  data/SRR000001 -t /dev/shm`
+`$time fasterq-dump  data/SRR000001 -t /dev/shm -e 8`
+`$time fasterq-dump  data/SRR000001 -t /dev/shm -e 10`
 
 Don't forget to repeat the commands at least 2 times, to exclude other influences like caching or network load.
 
@@ -104,13 +110,15 @@ The tool can create different formats:
 #### 1. FASTQ/FASTA  split 3
 The spots are split into _( biological )_ reads, for each read : 4 lines of FASTQ or 2 lines of FASTA  are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. Unmated reads are placed in *.fastq. If the accession has no spots with one single read, the *.fastq-file will not be created.
 
-```This is the default ( no option is necessary )```
+`example: $fasterq-dump SRR000001`
+
 [[/images/split3-mode.png]]
 
 #### 2. FASTQ/FASTA split spot  
 The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
 
-`--split-spot ( -s )`
+`example: $fasterq-dump SRR000001 --split-spot`
+
 [[/images/split-spot-mode.png]]
 [[/images/split-spot-tech-mode.png]]
 
