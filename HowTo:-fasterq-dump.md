@@ -213,6 +213,7 @@ for a flat table like SRR000001 it looks like this:
     reads read     : 470,985
     reads written  : 470,985
 
+***
 
 Because we have changed the defaults to be different and more meaningful than `fastq-dump`, here is a list of equivalent command-lines, but `fasterq-dump` will be faster.
 
