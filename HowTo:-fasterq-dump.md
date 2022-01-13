@@ -6,11 +6,11 @@ It is a commandline-tool that is available for Linux, macOS, and Windows.
 
 It is a part of the SRA-toolkit.
 
-[[01.-Downloading-SRA-Toolkit.md]]
+[[01.-Downloading-SRA-Toolkit]]
 
-[[02.-Installing-SRA-Toolkit.md]]
+[[02.-Installing-SRA-Toolkit]]
 
-[[03.-Quick-Toolkit-Configuration.md]]
+[[03.-Quick-Toolkit-Configuration]]
 
 Fasterq-dump is the successor to the older fastq-dump tool, but faster.
 However: it is not a drop-in replacement, options and defaults are different.
