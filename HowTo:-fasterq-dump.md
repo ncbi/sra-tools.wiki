@@ -232,7 +232,7 @@ Because we have changed the defaults to be different and more meaningful than `f
 Here are some important differences to `fastq-dump`:
 
 1. The `-Z|--stdout` option does not work for split-3 and split-files.
-   The tool will fall back to producing files in these cases.
+   The tool will fail in these cases.
    
 2. There is no `--gzip|--bizp2` option, you have to compress your files
    explicitly after they have been written.
@@ -243,5 +243,5 @@ Here are some important differences to `fastq-dump`:
 4. `fasterq-dump` does not take multiple accessions, just one.
 
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
-   `fasterq-dump` version 2.9.1 processes always the whole accession, although it may support partial access in future versions.
+   `fasterq-dump` processes always the whole accession, although it may support partial access in future versions.
 
