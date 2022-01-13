@@ -1,9 +1,51 @@
 # fasterq-dump
 ## a faster _fastq-dump_
 ***
+The fasterq-dump tool extracts data in FASTQ- or FASTA-format from SRA-accessions.
+It is a commandline-tool that is available for Linux, macOS, and Windows.
 
-The fasterq-dump tool uses temporary files and multi-threading to speed up the extraction of FASTQ-files or FASTA-files  from SRA-accessions. Be aware that the commandline-parameters are similar to the older fastq-dump, but not identical.
+It is a part of the SRA-toolkit.
+	https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
+	https://github.com/ncbi/sra-tools/wiki/02.-Installing-SRA-Toolkit
+	https://github.com/ncbi/sra-tools/wiki/03.-Quick-Toolkit-Configuration
+	
+Fasterq-dump is the successor to the older fastq-dump tool, but faster.
+However: it is not a drop-in replacement, options and defaults are different.
 
+The tool has one mandatory argument: the accession.
+
+	example:	$fasterq-dump SRR000001
+
+An accession can be specified in 2 different ways:
+
+	(1) bare accession like : $fasterq-dump SRR000001
+	
+	or
+	
+	(2) a file-system path : $fasterq-dump ~/data/SRR000001
+
+In case of a bare accession, a working internet connection is needed.
+
+In case of a file-system path, the path can be absolute or relative.
+
+	absolute:	$fasterq-dump /home/user/data/SRR000001
+	relative:	$fasterq-dump ./SRR000001
+	
+An accession is not a file, it is a container of files.
+In some cases this container has only one file, in other cases many files.
+Because of that, it is best practice to always specify a directory.
+
+	good:	$fasterq-dump /home/user/data/SRR000001
+	bad:	$fasterq-dump /home/user/data/SRR000001/SRR000001.sra
+	
+The bad case may work for some accessions and fail for others.
+
+For best performance it is recommended to use 'prefetch' to download the accession:
+	https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump
+
+Fasterq-dump has many options, you can display them by running:
+
+	$fasterq-dump -h
 
 [[/images/basic_function.png]]
 
