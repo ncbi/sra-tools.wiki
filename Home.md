@@ -2,11 +2,11 @@ Welcome to the **sra-tools** wiki!
 
 ## ANNOUNCEMENTS:
 
-December 10, 2021
+February 10, 2022
 
-NCBI’s SRA will change the source build system to use CMake in the next toolkit release (date TBD). This change is an important step to improve developers’ productivity as it provides unified cross platform access to support multiple build systems. This change affects developers building NCBI SRA tools from source. Old makefiles and build systems will no longer be supported after we make this change.
+NCBI's SRA changed the source build system to use CMake in toolkit release 3.0.0. This change is an important step to improve developers’ productivity as it provides unified cross platform access to support multiple build systems. This change affects developers building NCBI SRA tools from source. ld makefiles and build systems are no longer supported.
 
-This change will also include the structure of GitHub repositories, which will undergo consolidation to provide an easier environment for building tools and libraries (NGS libs and dependencies are consolidated). Consolidation of NGS libraries and dependencies provides better usage scope isolation and makes building more straightforward.
+This change will also include the structure of GitHub repositories, which will underwent consolidation to provide an easier environment for building tools and libraries (NGS libs and dependencies are consolidated). Consolidation of NGS libraries and dependencies provides better usage scope isolation and makes building more straightforward.
 
 ### **Affected repositories**
 
