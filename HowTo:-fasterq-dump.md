@@ -247,3 +247,42 @@ Here are some important differences to `fastq-dump`:
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
    `fasterq-dump` processes always the whole accession, although it may support partial access in future versions.
 
+***
+
+To approach feature parity with fastq-dump, fasterq-dump supports a flexible defline. That means you can supply a user-defined defline for the the sequence and quality sections of FASTQ. There are 2 new commandline-parameters for that:
+
+`--seq-defline FORMAT` and `--qual-defline FORMAT`
+
+The format is a text that may contain these variables:
+
+`$ac` ... the accession
+
+`$sn` ... the spot-name
+
+`$sg` ... the spot-group
+
+`$si` ... the spot-id ( the number of the spot )
+
+`$ri` ... the read-id ( the number of a read within a spot )
+
+`$rl` ... the read-length
+
+The accession, spot-id, read-id, and read-length are always available - but the spot-group and/or spot-name might be missing or empty. If a variable is missing or empty it does not produce an error - it will be omitted from the defline.
+
+Please be aware that if the tool is used from within a shell-script, the format-string must be escaped to keep the shell from interpreting the variable names.
+
+If no user-define is given to the tool, the following defaults are used:
+
+FASTQ:
+
+if not splitting `@$ac.$si $sn length=$rl`/`+$ac.$si $sn length=$rl`
+
+if splitting: `@$ac.$si/$ri $sn length=$rl`/`+$ac.$si/$ri $sn length=$rl`
+
+FASTA:
+
+if not splitting `>$ac.$si $sn length=$rl`
+
+if splitting: `>$ac.$si/$ri $sn length=$rl`
+
+Be careful to choose the correct first character `@`/`+`/`>` based on the desired output (FASTQ/FASTA), as the tool will not correct it.
