@@ -286,3 +286,8 @@ if not splitting `>$ac.$si $sn length=$rl`
 if splitting: `>$ac.$si/$ri $sn length=$rl`
 
 Be careful to choose the correct first character `@`/`+`/`>` based on the desired output (FASTQ/FASTA), as the tool will not correct it.
+
+example for a shorter defline ( just containing the spot-name ) :
+
+`$sam-dump SRRXXXXXX --seq-defline '@$sn' --qual-defline '+$sn'`
+
