@@ -1,6 +1,9 @@
 # fasterq-dump
+
 ## a faster _fastq-dump_
-***
+
+---
+
 The fasterq-dump tool extracts data in FASTQ- or FASTA-format from SRA-accessions.
 It is a commandline-tool that is available for Linux, macOS, and Windows.
 
@@ -17,30 +20,30 @@ However: it is not a drop-in replacement, options and defaults are different.
 
 The tool has one mandatory argument: the accession.
 
-	example:	$fasterq-dump SRR000001
+    example:	$fasterq-dump SRR000001
 
 An accession can be specified in 2 different ways:
 
-	(1) bare accession: $fasterq-dump SRR000001
-	
-	or
-	
-	(2) a file-system path: $fasterq-dump ~/data/SRR000001
+    (1) bare accession: $fasterq-dump SRR000001
+
+    or
+
+    (2) a file-system path: $fasterq-dump ~/data/SRR000001
 
 For a bare accession, a working internet connection is needed.
 
 For a file-system path, the path can be absolute or relative.
 
-	absolute:	$fasterq-dump /home/user/data/SRR000001
+    absolute:	$fasterq-dump /home/user/data/SRR000001
 	relative:	$fasterq-dump ./SRR000001
-	
+
 An accession is not a file, it is a container of files.
 Depending in the data submitted to NCBI, the container will have just one file or many files.
 Because of that, best practice is to always specify a directory.
 
-	example:	$fasterq-dump /home/user/data/SRR000001
+    example:	$fasterq-dump /home/user/data/SRR000001
 	incorrect:	$fasterq-dump /home/user/data/SRR000001/SRR000001.sra
-	
+
 The incorrect example may work for some accessions and fail for others.
 
 For best performance it is recommended to use 'prefetch' to download the accession:
@@ -48,7 +51,7 @@ For best performance it is recommended to use 'prefetch' to download the accessi
 
 Fasterq-dump has many options, you can display them by running:
 
-	$fasterq-dump -h
+    $fasterq-dump -h
 
 [[/images/basic_function.png]]
 
@@ -110,41 +113,46 @@ on Mac:     `$/usr/sbin/sysctl -n hw.ncpu`
 The tool can create different formats:
 
 #### 1. FASTQ/FASTA  split 3
+
 The spots are split into _( biological )_ reads, for each read : 4 lines of FASTQ or 2 lines of FASTA  are written. For spots having 2 reads, the reads are written into the *_1.fastq and *_2.fastq files. Unmated reads are placed in *.fastq. If the accession has no spots with one single read, the *.fastq-file will not be created.
 
-	`example: $fasterq-dump SRR000001`
+    `example: $fasterq-dump SRR000001`
 
 [[/images/split3-mode.png]]
 
-#### 2. FASTQ/FASTA split spot  
+#### 2. FASTQ/FASTA split spot
+
 The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
 
-	`example: $fasterq-dump SRR000001 --split-spot`
+    `example: $fasterq-dump SRR000001 --split-spot`
 
 [[/images/split-spot-mode.png]]
 [[/images/split-spot-tech-mode.png]]
 
-#### 3. FASTQ/FASTA split file  
+#### 3. FASTQ/FASTA split file
+
 The spots are split into reads, for each read : 4 lines of FASTQ or 2 lines of FASTA are written, each n-th read into a different file.
 
-	`example: $fasterq-dump SRR000001 --split-file`
+    `example: $fasterq-dump SRR000001 --split-file`
 [[/images/split-files-mode.png]]
 [[/images/split-files-tech-mode.png]]
 
 #### 4. FASTQ/FASTA concatenated
+
 The spots are not split : 4 lines of FASTQ or 2 lines of FASTA are written into one output-file for each spot. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'.
 
-	`example: $fasterq-dump SRR000001 --concatenate-reads`
+    `example: $fasterq-dump SRR000001 --concatenate-reads`
 
 [[/images/concat-mode.png]]
 [[/images/concat-tech-mode.png]]
 
 #### 5. FASTA unsorted
+
 The spots are split into reads, for each read : 2 lines of FASTA are written into the single output-file. This mode allows for the output to be redirected to stdout via: '--stdout ( -Z )'. This mode is indentical to the split-spot-mode, with the only difference beeing that the original order of the spots and reads is not preserved and it being exlusivly for FASTA. The reason for the existence of this mode is the fact that this mode is faster then the split-spot-mode, and does not use temporary files.
 
-	`example: $fasterq-dump SRR000001 --fasta-unsorted`
+    `example: $fasterq-dump SRR000001 --fasta-unsorted`
 
-***
+---
 
 It is possible that you exhaust the space at your filesystem while converting large accessions. This can happen with this tool more often because it uses additional scratch-space to increase speed. It is a good idea to perform some simple checks before you perform the conversion. First you should know how big an accession is. Let us use the accession SRR341578 as an example:
 
@@ -190,7 +198,7 @@ separately for the temporary files and the output-file(s).
 
 `example: $fasterq-dump SRR000001 -t /dev/shm --disk-limit-tmp 8GB --disk-limit 100GB`
 
-***
+---
 
 In order to give you some information about the progress of the conversion there is a progress-bar that can be activated.
 
@@ -215,7 +223,7 @@ for a flat table like SRR000001 it looks like this:
     reads read     : 470,985
     reads written  : 470,985
 
-***
+---
 
 Because we have changed the defaults to be different and more meaningful than `fastq-dump`, here is a list of equivalent command-lines, but `fasterq-dump` will be faster.
 
@@ -235,19 +243,15 @@ Here are some important differences to `fastq-dump`:
 
 1. The `-Z|--stdout` option does not work for split-3 and split-files.
    The tool will fail in these cases.
-   
 2. There is no `--gzip|--bizp2` option, you have to compress your files
    explicitly after they have been written.
-
 3. There is no `-A` option for the accession; just specify the accession
    or the absolute path directly.
-
 4. `fasterq-dump` does not take multiple accessions, just one.
-
 5. There is no `-N|--minSpotId` and no `-X|--maxSpotId` option.
    `fasterq-dump` processes always the whole accession, although it may support partial access in future versions.
 
-***
+---
 
 To approach feature parity with fastq-dump, fasterq-dump supports a flexible defline. That means you can supply a user-defined defline for the the sequence and quality sections of FASTQ. There are 2 new commandline-parameters for that:
 
@@ -291,3 +295,34 @@ example for a shorter defline ( just containing the spot-name ) :
 
 `$sam-dump SRRXXXXXX --seq-defline '@$sn' --qual-defline '+$sn'`
 
+---
+
+For every version newer and including 3.0.5 of the sra-toolkit, the fasterq-dump tool can handle PacBio accessions. There is no commandline switch neccessary to enable this feature. These PacBio accessions may or may not contain a consensus table in addition to the regular sequence table. Fasterq-dump will produce its output from the consensus table if it is present; otherwise, it will use the regular sequence table. If the user wants the output sourced from the sequence table, even if a consensus table is present, the following command can be used:
+
+fasterq-dump SRRXXXXXX --table SEQUENCE
+
+---
+
+For every version newer and including 3.0.5 of the sra-toolkit, the fasterq-dump tool has some new functionality regarding references.
+
+The new option '--fasta-ref-tbl' extracts references used to align the accession in FASTA-format. This option only works on accessions which are aligned, and because of that have a reference table. Each reference is extracted into one single FASTA-record in the output file. The output file is named after the accession with the extension 'ref.fasta' appended.
+
+fasterq-dump SRRXXXXXX --fasta-ref-tbl
+This command produces a single file named 'SRRXXXXXX.ref.fasta'.
+
+fasterq-dump SRRXXXXXX --fasta-ref-tbl -Z
+This command produces the same output on stdout.
+
+fasterq-dump SRRXXXXXX --ref-report
+This command enumerates the references used by the accession on stdout. If the accession does not use references, the command will fail with an error message and return a non-zero error code. It can be used to test if an accession does contain references and is aligned.
+
+fasterq-dump SRRXXXXXX --fasta-ref-tbl --internal-ref
+This command extracts only internal references into the output file. Internal references are non-standard scaffoldings the submitter included in the submission and the bases of them are stored in the accession.
+
+fasterq-dump SRRXXXXXX --fasta-ref-tbl --external-ref
+This command extracts only external references into the output file. External references are canonical RefSeq accessions that are used in the accession. The bases of these references are not stored in the accession.
+
+fasterq-dump SRRXXXXXX --fasta-ref-tbl --ref-name NC_011752.1
+This command extracts only the named reference. The '--ref-name' option can be used multiple times per command. If a reference is not found, the option is ignored. If none of the requested references is found, an empty file is produced. Each reference used by an accession can be named in 2 ways: the canonical name like 'NC_001133.9' or the user-supplied name like 'I' or 'chr1'. The user supplied names are non-standard and specific to each accession. The user can use the '--ref-report' option to inspect the names used. Both names can be used to extract a specific reference. By default the canonical name is used in the defline of the FASTA-output. This default can be overwritten with the 'use-name' option. If this option is used, the submitter-supplied name is used in the defline of the FASTA-records.
+
+There is one more option: '--fasta-concat-all'. This option is designed to be used on RefSeq accessions not on regular SRA accession. This option produces one single FASTA-record for the whole RefSeq accession.
