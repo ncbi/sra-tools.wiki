@@ -1,11 +1,10 @@
 Welcome to the **sra-tools** wiki!
 
-## SRA Toolkit 3.0.5
-### May 9, 2023
+## SRA Toolkit 3.0.6
+### July 10, 2023
 
-SRA Toolkit version 3.0.5 was released with two new features added to fasterq-dump. The first feature allows fasterq-dump to be used on runs from PacBio sequencers.
-The second feature enables fasterq-dump to access the reference data stored in aligned runs.
+SRA Toolkit version 3.0.6 was released with updates to access tokens within GCP and a bug fix for storing user paths in Windows configurations.
 
-All tools in the SRA Toolkit now provide an error report that can be sent to NCBI to help troubleshoot problems when using the toolkit. Tool error messages will include the error report file path and email address where the report can be sent. It is recommended to include details on how the toolkit was being used at the time. 
+There is a change in behavior to faster-dump in this release. When the --include-technical option is selected fasterq-dump will now automatically switch to --split-files and alert the user to this. This ensures that technical reads are included in the output.
 
 For a full history of changes, please refer to [CHANGES.md](https://github.com/ncbi/sra-tools/blob/master/CHANGES.md).
