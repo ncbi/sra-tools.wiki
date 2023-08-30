@@ -1,5 +1,6 @@
 Welcome to the **sra-tools** wiki!
 
+## SRA Toolkit 3.0.7 was released on August 29.
 ## SRA Toolkit 3.0.6
 ### July 10, 2023
 
