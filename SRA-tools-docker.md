@@ -16,8 +16,6 @@ The toolkit expects to find the preconfigured settings file in
 settings file is put in `/root/.ncbi/user-settings.mkfg`. If you change (or your
 workflow engine changes) the `HOME` environment variable, you should move or
 copy `/root/.ncbi/user-settings.mkfg` to `${HOME}/.ncbi/user-settings.mkfg`.
-**Otherwise, you will get a message saying that the toolkit requires
-configuration.**
 
 For example:
 ```
