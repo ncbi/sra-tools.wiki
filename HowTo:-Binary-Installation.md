@@ -1,4 +1,4 @@
-### The SRA Toolkit provides **64-bit** binary installations for the Ubuntu and CentOS Linux distributions, for Mac OS X, and for Windows.
+### The SRA Toolkit provides **64-bit** binary installations for the Ubuntu and Alma Linux distributions, for Mac OS X, and for Windows.
 
 #### The current binaries for:
 
@@ -6,7 +6,7 @@ OS | are available here
 ---- | ------------------
 **Windows** | [sratoolkit.current-win64.zip] (http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-win64.zip)
 **Ubuntu** | [sratoolkit.current-ubuntu64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz)
-**CentOS** | [sratoolkit.current-centos_linux64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz)
+**AlmaLinux** | [sratoolkit.current-alma_linux64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-alma_linux64.tar.gz)
 **Mac OS X** | [sratoolkit.current-mac64.tar.gz](http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz)
 
 #### For installing on Windows:
