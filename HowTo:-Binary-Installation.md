@@ -56,7 +56,7 @@ Note the name of the directory that `tar` created. The name of this directory ch
 
 ##### 3. For convenience (and to show you where the binaries are) append the path to the binaries to your `PATH` environment variable:
 ```sh
-export PATH=$PATH:$PWD/sratoolkit.2.4.0-1.mac64/bin
+export PATH=$PWD/sratoolkit.2.4.0-1.mac64/bin:$PATH
 ```
 
 ##### 4. Verify that the binaries will be found by the shell:
