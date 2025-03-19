@@ -43,7 +43,7 @@ The `406` in parenthesis is a response code from our HTTP server which may not b
 ## The Most Common Cause and Remedy
 We see this error most often with release `2.3.5` of the toolkit from years ago, on Ubuntu or Debian systems. This is because for a while there was a team that was associated with Debian that was building our software and packaging it as DEB files to support installation via `apt`. After version `2.3.5`, they stopped building our packages, but they remain available and many people _(naturally)_ try to get their tools via this mechanism. As a result, Ubuntu users who installed bio-informatics packages using `apt` will be stuck in time with regard to the SRA Toolkit.
 
-The remedy is to uninstall the old SRA Toolkit tools from your system and download the latest tools from https://github.com/ncbi/sra-tools/wiki/Downloads .
+The remedy is to uninstall the old SRA Toolkit tools from your system and download the latest tools from https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit .
 
 ## Why do you use tar instead of proper packages?
 We've toyed with the idea for years, but there are a few characteristics of our code that complicate the issue.
